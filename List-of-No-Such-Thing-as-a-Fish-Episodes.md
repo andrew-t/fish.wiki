@@ -367,7 +367,7 @@ Presenters: Harkin, Murray, Ptaszynski, and Schreiber
 * Male turkeys blush when they see female turkeys. (Ptaszynski)
 * The composer of the song "Jingle Bells", James Pierpont, also wrote a song called "We Conquer or Die". (Murray)
 
-# Special 1. [No Such Thing As Unbroadcastable Material][citenote52] (2014-12-31)
+# Special 1. No Such Thing As Unbroadcastable Material (2014-12-31)
 
 Presenters: Alex Bell, Harkin, Anne Miller, Murray, Ptaszynski, and Schreiber
 
@@ -811,7 +811,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * There are people who mine for jeans. (Murray)
 * Jesus Christ had a monobrow. (Schreiber)
 
-# Special 2. [The One Show Special][citenote113] (2015-11-19)
+# Special 2. The One Show Special (2015-11-19)
 
 Presenters: Matt Baker, John Bishop, Harkin, Alex Jones, Murray, Ptaszynski and Schreiber
 
@@ -819,6 +819,15 @@ Presenters: Matt Baker, John Bishop, Harkin, Alex Jones, Murray, Ptaszynski and 
 * The largest object ever discovered is a hole: the supervoid. (Ptaszynski)
 * In 2012 a kestrel was arrested in Turkey on suspicion of spying. (Schreiber)
 * The phrase "van man" pre-dates the invention of the van. (Murray)
+
+# Vinyl. No Such Thing as John Johnson (2015-11-20)
+
+Presenters: Harkin, Murray, Ptaszynski and Schreiber
+
+* Swiss cheese is losing its holes. (Ptaszynski)
+* There is a ski shop in the middle of the Sahara desert. (Murray)
+* The world's only firework-boxing match took place in London in 1937. (Harkin)
+* You have a cell in your brain specifically dedicated to Jennifer Aniston. (Schreiber)
 
 # 88. [No Such Thing As A Moon Sausage Bullet][citenote115] (2015-11-20)
 
@@ -874,7 +883,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * When it gets really cold Christmas trees can turn into glass. (Murray)
 * One of the contenders for this year's Christmas charts is a prog rock album by Pope Francis. (Schreiber)
 
-#94. [No Such Thing As Sexy Mucus Pajamas][citenote124] (2016-01-01)
+# 94. [No Such Thing As Sexy Mucus Pajamas][citenote124] (2016-01-01)
 
 Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
@@ -1265,7 +1274,7 @@ Presenters: Alex Bell, Murray, Ptaszynski and Schreiber
 * Scientists have developed barcodes for zebras. (Murray)
 * Agatha Christie was once turned away from a party held in her honour. (Bell)
 * Different species of dolphin babysit each other's children. (Ptaszynski)
-Jackie Stallone is a bum-reader. (Schreiber)
+* Jackie Stallone is a bum-reader. (Schreiber)
 
 # 136. [No Such Thing As A Wolf Diving For Clams][citenote178] (2016-10-21)
 
