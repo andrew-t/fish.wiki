@@ -367,7 +367,7 @@ Presenters: Harkin, Murray, Ptaszynski, and Schreiber
 * Male turkeys blush when they see female turkeys. (Ptaszynski)
 * The composer of the song "Jingle Bells", James Pierpont, also wrote a song called "We Conquer or Die". (Murray)
 
-# Special 1. [No Such Thing As Unbroadcastable Material][#citenote52] (2014-12-31)
+# Special 1. [No Such Thing As Unbroadcastable Material][citenote52] (2014-12-31)
 
 Presenters: Alex Bell, Harkin, Anne Miller, Murray, Ptaszynski, and Schreiber
 
@@ -811,23 +811,15 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * There are people who mine for jeans. (Murray)
 * Jesus Christ had a monobrow. (Schreiber)
 
-<tr class="vevent" style="text-align:center;background:#F2F2F2">
-<th scope="row" id="epSpecial_2" style="text-align:center">Special 2</th>
-<td class="summary" style="text-align:left">"The One Show Special"<sup id="cite_ref-113" class="reference"><a href="#citenote113" class="anch-link">[90]</a></sup>
+# Special 2. [The One Show Special][citenote113] (2015-11-19)
 
-<td>Matt Baker, John Bishop, Harkin, Alex Jones, Murray, Ptaszynski and Schreiber
+Presenters: Matt Baker, John Bishop, Harkin, Alex Jones, Murray, Ptaszynski and Schreiber
 
-<td>19&nbsp;November&nbsp;2015<span style="display:none">&nbsp;(<span class="bday dtstart published updated">2015-11-19</span>)</span>
-
-</tr>
-<tr>
-<td class="description" colspan="4" style="border-bottom:solid 3px #000000">
 * The total number of hours spent by people watching <i>The One Show</i> this year is the same as the total number of hours that have passed since humans left Africa. (Harkin)
 * The largest object ever discovered is a hole: the supervoid. (Ptaszynski)
 * In 2012 a kestrel was arrested in Turkey on suspicion of spying. (Schreiber)
 * The phrase "van man" pre-dates the invention of the van. (Murray)
 
-</tr>
 # 88. [No Such Thing As A Moon Sausage Bullet][citenote115] (2015-11-20)
 
 Presenters: Harkin, Murray, Ptaszynski and Schreiber
@@ -1387,7 +1379,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * The German word for "squirrel" literally means "nut croissant".
 * A kangaroo licks its arms to stay cool.
 
-# Special 3 [No Such Thing As A Fish: Extra Bits][citenote192] (2016-12-30)
+# Special 3 No Such Thing As A Fish: Extra Bits (2016-12-30)
 
 Presenters: Alex Bell, Piers Fletcher, Harkin, Anne Miller, Murray, Ptaszynski and Schreiber
 
@@ -1528,7 +1520,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * Old Faithful used to be used as a washing machine. (Ptaszynski)
 * There are three world's largest porch swings, in Louisiana, Nebraska and Ontario, and none of them is on a porch. (Murray)
 
-# 161. [No Such Thing As A Magic Donkey][citenote209] (2017-04-21)
+# 161. [No Such Thing As A Magic Donkey][citenote208] (2017-04-21)
 
 Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
