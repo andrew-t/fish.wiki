@@ -1364,17 +1364,10 @@ Presenters: Alex Bell, Harkin, Murray and Schreiber
 * A day on the Sun lasts both 25 and 38 Earth days. (Schreiber)
 * In 1945, police in Halifax, Nova Scotia initiated a campaign to stop people from beeping their car horns in Morse code to signal out vile and filthy language. (Harkin)
 
-<tr class="vevent" style="text-align:center;background:#F2F2F2">
-<th scope="row" id="ep145" style="text-align:center">145</th>
-<td class="summary" style="text-align:left">"No Such Thing As E.T. Part Three"<sup id="cite_ref-190" class="reference"><a href="#citenote190" class="anch-link">[148]</a></sup>
+# 145. [No Such Thing As E.T. Part Three][citenote190] (2016-12-23)
 
-<td>Harkin, Murray, Ptaszynski and Schreiber
+Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
-<td>23&nbsp;December&nbsp;2016<span style="display:none">&nbsp;(<span class="bday dtstart published updated">2016-12-23</span>)</span>
-
-</tr>
-<tr>
-<td class="description" colspan="4" style="border-bottom:solid 3px #000000">
 * The word "soon", can mean "right now", but people misused it, so it came to mean, "in a bit".
 * The number plate of the car in which Franz Ferdinand was shot is the date that World War One ended: A111118.
 * Australian bush rangers would put the horseshoes on their horses backwards so the tracks would appear to be going in the opposite direction.
@@ -1402,20 +1395,12 @@ Presenters: Alex Bell, Harkin, Murray and Schreiber
 * The German word for "squirrel" literally means "nut croissant".
 * A kangaroo licks its arms to stay cool.
 
-</tr>
-<tr class="vevent" style="text-align:center;background:#F2F2F2">
-<th scope="row" id="epSpecial_3" style="text-align:center">Special 3</th>
-<td class="summary" style="text-align:left">"No Such Thing As A Fish: Extra Bits"<sup id="cite_ref-192" class="reference"><a href="#citenote192" class="anch-link">[149]</a></sup>
+# Special 3 [No Such Thing As A Fish: Extra Bits][cite_ref-192] (2016-12-30)
 
-<td>Alex Bell, Piers Fletcher, Harkin, Anne Miller, Murray, Ptaszynski and Schreiber
+Presenters: Alex Bell, Piers Fletcher, Harkin, Anne Miller, Murray, Ptaszynski and Schreiber
 
-<td>30&nbsp;December&nbsp;2016<span style="display:none">&nbsp;(<span class="bday dtstart published updated">2016-12-30</span>)</span>
+A collection of previously unreleased material from 2016.
 
-</tr>
-<tr>
-<td class="description" colspan="4" style="border-bottom:solid 3px #000000">A collection of previously unreleased material from 2016.
-
-</tr>
 # 146. [No Such Thing As A Queen Orca][citenote193] (2017-01-06)
 
 Presenters: Harkin, Murray, Sara Pascoe and Schreiber
