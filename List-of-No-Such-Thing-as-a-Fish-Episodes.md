@@ -104,7 +104,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * If the 2014 version of Godzilla really existed, it would produce 12.9&nbsp;million gallons of urine a day. (Harkin)
 * The real Long John Silver – William Ernest Henley, was the father of the real Wendy Darling – Margaret Henley. (Ptaszynski)
 * The tin foil hat worn by conspiracy theorists to stop the government sending messages into their brains actually has the opposite effect. It amplifies the signal. (Schreiber)
-Geese sometimes fly upside-down to lose height quickly when they come into land. (Murray)
+* Geese sometimes fly upside-down to lose height quickly when they come into land. (Murray)
 
 # 13. [No Such Thing As A Funny Nazi][citenote14] (2014-05-30)
 
@@ -140,7 +140,7 @@ Presenters: Alex Bell, Harkin, Anne Miller, Ptaszynski, Schreiber
 * The World Record for the most kicks to one's own head is 127 in a minute. (Harkin)
 * There is a bear in the Pyrenees which is facing castration because he has fathered nearly all the other bears in the area. (Miller)
 * Poland's only official ghost hunter thinks that ghosts have given up on haunting humans. (Schreiber)
-Nuclear fallout from the Cold War is being used to solve murders. (Ptaszynski)
+* Nuclear fallout from the Cold War is being used to solve murders. (Ptaszynski)
 
 # 17. [No Such Thing As A Bassoon in a Football Stadium][citenote19] (2014-07-11)
 
@@ -149,7 +149,7 @@ Presenters: Harkin, John Lloyd, Murray, Ptaszynski and Schreiber
 * The first known football chant was composed by Edward Elgar. (Ptaszynski)
 * Eric Cantona was raised in a cave. (Schreiber)
 * In the first World Cup final, Uruguay and Argentina could not agree on the size of the ball to use, so they used Argentina's small ball in the first half and Uruguay's big ball in the second. After half time Argentina were 2–1 up, but by the end Uruguay won 4–2. (Harkin)
-FIFA has more members than the United Nations. (Lloyd)
+* FIFA has more members than the United Nations. (Lloyd)
 
 # 18. [No Such Thing As A Kilt on the Battlefield][citenote20] (2014-07-18)
 
@@ -167,7 +167,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * A kangaroo's tail is used as a leg, so they have either three or five legs. (Harkin)
 * During the financial crisis of 1720, known as the South Sea Bubble, the Houses of Parliament called for stockbrokers to be sewn into sacks filled with poisonous snakes and thrown into the River Thames. (Ptaszynski)
 * There are three times as many estate agents in the UK as there are members of the British Armed Forces. (Murray)
-Medieval manuscripts are littered with drawings of warfare between snails and knights. No-one knows why. (Schreiber)
+* Medieval manuscripts are littered with drawings of warfare between snails and knights. No-one knows why. (Schreiber)
 
 # 20. [No Such Thing As A Dangerous Daffodil][citenote22] (2014-08-01)
 
@@ -176,7 +176,7 @@ Presenters: Harkin, Anne Miller, Murray and Schreiber
 * The most painful place on the human body to be stung by a bee is the nostril. (Harkin)
 * For breakfast, Walt Disney ate fresh doughnuts dunked in Scotch whisky. (Schreiber)
 * The French word for arsenic used to be "poudre de succession" or "inheritance powder", because it was used in so many murders. (Miller)
-Shouting at drivers improves their driving. (Murray)
+* Shouting at drivers improves their driving. (Murray)
 
 # 21. [No Such Thing As A Testicle-Retracting Sumo Wrestler][citenote23] (2014-08-08)
 
@@ -203,7 +203,7 @@ Presenters: Alex Bell, Harkin, Ptaszynski and Schreiber
 * Alexander the Great banned beards in battle to combat beard-pulling. (Ptaszynski)
 * Psychopaths do not experience contagious yawning as often as non-psychopaths. (Schreiber)
 * The Big Bang was quieter than a Motörhead concert. (Harkin)
-Pixar accidentally deleted <i>Toy Story 2</i> while they were half-way through making it. (Bell)
+* Pixar accidentally deleted <i>Toy Story 2</i> while they were half-way through making it. (Bell)
 
 # 24. [No Such Thing As A Malicious Robot][citenote26] (2014-08-29)
 
@@ -275,7 +275,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * In the 17th century there was a prophet called Dorothy Harling who would cure you of your sins by urinating on the offending body part. (Harkin)
 * Despite the fact that homosexuality is illegal in South Sudan a woman can have a female husband and a child can have a female father. (Ptaszynski)
 * Tommy Flowers, the designer of the Colossus computer, discovered that the way to prevent the valves from blowing up was not turning it off and on again. (Schreiber)
-Botanists in Kew Gardens checked a £1.29 bag of supermarket mushrooms and found three species of mushroom previously unknown to science. (Murray)
+* Botanists in Kew Gardens checked a £1.29 bag of supermarket mushrooms and found three species of mushroom previously unknown to science. (Murray)
 
 # 32. [No Such Thing As A Good Gift For Gordon Brown][citenoteEpisode3236] (2014-10-24)
 
@@ -284,7 +284,7 @@ Presenters: Harkin, Ash Gardner, Murray, Ptaszynski and Schreiber
 * In 1060 BC, the entire Egyptian city of Pi-Ramesses was moved 20 kilometres to the north because part of the River Nile dried up. (Gardner)
 * In 1864 a friend of Charles Dickens had a flatpack Swiss chalet sent to his home as a Christmas present. (Ptaszynski)
 * Neuroscientists can tell if you are a musician simply by looking at your brain. (Harkin)
-Jack L. Warner, head of Warner Bros., spotted that from the air his studios looked identical to a nearby aircraft factory, so on the roof he painted an arrow and the words "Lockheed: That Way". (Schreiber)
+* Jack L. Warner, head of Warner Bros., spotted that from the air his studios looked identical to a nearby aircraft factory, so on the roof he painted an arrow and the words "Lockheed: That Way". (Schreiber)
 
 # 33. [No Such Thing As A Clairvoyant Chicken][citenote38] (2014-10-31)
 
@@ -311,7 +311,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * Viking names included "desirous of beer", "squat-wiggle", "lust-hostage", "short penis", "able to fill a bay with fish by magic" and "the man without trousers". (Harkin)
 * <i>You Only Live Once</i> is Katie Price's fourth autobiography. (Schreiber)
 * William Morton, the father of anaesthesia, first experimented on himself but kept falling asleep before he could describe the results. (Ptaszynski)
-Chessington World of Adventures has banned animal-print onesies to stop the animals there getting confused. (Murray)
+* Chessington World of Adventures has banned animal-print onesies to stop the animals there getting confused. (Murray)
 
 # 36. [No Such Thing As A Game of King's Footsie][citenote42] (2014-11-21)
 
@@ -461,7 +461,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * The son of Henry Perky, the man who invented shredded wheat, was also an inventor. He invented round shredded wheat. (Ptaszynski)
 * In the 1960s a Canadian psychologist visited cafes across the world counting how much couples touched each other. In Puerto Rico it was 180 times in an hour; in Paris it was 110; in London it was zero. (Murray)
 * In a particular time and place in history, you could avoid castration by shouting the word "Soho". (Harkin)
-Matthieu Ricard, named the happiest man in the world, is unhappy that people call him the happiest man in the world. (Schreiber)
+* Matthieu Ricard, named the happiest man in the world, is unhappy that people call him the happiest man in the world. (Schreiber)
 
 # 52. [No Such Thing As A Worthless Bucket of Urine][citenote66] (2015-03-13)
 
@@ -506,7 +506,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * For 200 years after tomatoes made it to England, they were grown almost entirely for ornamental reasons. (Ptaszynski)
 * NASA is planning on giving the Moon a moon. (Schreiber)
 * Basil Rathbone, one of the first men to play Sherlock Holmes on film, spent much of World War One dressed as a tree. (Murray)
-Abraham Lincoln used his stovepipe hat to keep important documents hidden. (Harkin)
+* Abraham Lincoln used his stovepipe hat to keep important documents hidden. (Harkin)
 
 # 57. [No Such Thing As A Hoverhorse][citenote71] (2015-04-17)
 
@@ -515,7 +515,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * Monorails were originally horse-drawn. (Schreiber)
 * The Great Smog of 1952 was so bad that blind people led sighted people home from train stations. (Murray)
 * On 24 March 2015 the temperature in Antarctica was higher than that in Malta, Madrid and Marrakech. (Harkin)
-Jesse Bogdonoff, Tonga's official finance minister, was also the official court jester. (Ptaszynski)
+* Jesse Bogdonoff, Tonga's official finance minister, was also the official court jester. (Ptaszynski)
 
 # 58. [No Such Thing As Van Gogh the Elephant][citenote72] (2015-04-24)
 
@@ -578,7 +578,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * Bananas emit antimatter. (Harkin)
 * Slovenia's largest lake, Lake Cerknica, disappears every year. (Ptaszynski)
 * Half the world's saigas have died in the previous month and no-one knows why. (Murray)
-Barbra Streisand had a shopping mall built for her sole use under her house. (Schreiber)
+* Barbra Streisand had a shopping mall built for her sole use under her house. (Schreiber)
 
 # 65. [No Such Thing As A Chickenosaurus][citenote81] (2015-06-12)
 
@@ -587,7 +587,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * Cleaner fish can cheat their bosses, and their bosses can punish them. (Murray)
 * Al Qaeda's job application form has a question asking who should be contacted in the event that the applicant becomes a martyr. (Schreiber)
 * The single biggest expense for the computer game <i>Lego Universe</i> was to hire human moderators to make sure people were not making Lego penises. (Harkin)
-Jack Horner, the man who inspired the main character in <i>Jurassic Park</i>, is now building a chickenosaurus. (Ptaszynski)
+* Jack Horner, the man who inspired the main character in <i>Jurassic Park</i>, is now building a chickenosaurus. (Ptaszynski)
 
 # 66. [No Such Thing As A Robotic Margaret Atwood][citenote82] (2015-06-19)
 
@@ -623,7 +623,7 @@ Presenters: Alex Bell, Murray, Ptaszynski and Schreiber
 * In Peru depictions of the Last Supper show Jesus Christ and the disciples eating a guinea pig. (Murray)
 * The Citigroup Center skyscraper has a 400 tonne weight at the top of it to stop it from falling over. (Bell)
 * Canadian crime writer Howard Engel lost the ability to read while also not losing the ability to write. (Ptaszynski)
-Apple Inc. co-founder Steve Wozniak met his wife via a Dial-A-Joke call. (Schreiber)
+* Apple Inc. co-founder Steve Wozniak met his wife via a Dial-A-Joke call. (Schreiber)
 
 # 70. [No Such Thing As A Rat Multiborg][citenote86] (2015-07-17)
 
@@ -764,7 +764,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * In winter we should all wear our socks outside our shoes, because they are grip more on ice. (Schreiber)
 * Ancient Jerusalem's lost property office just involved shouting about what you lost in the hope that somebody had found it. (Murray)
 * Charles Blagden, the man who discovered why we sweat, found it out by getting into a sauna with a dog, a beef steak and an egg. (Ptaszynski)
-Stick insect sex can last for 79 days, and the insects are stuck together the whole time. (Harkin)
+* Stick insect sex can last for 79 days, and the insects are stuck together the whole time. (Harkin)
 
 # 83. [No Such Thing As A Flying Sniffer Dog][citenote104] (2015-10-16)
 
@@ -845,7 +845,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * Before trains had corridors guards had to climb along the outside of the carriage to check your ticket. (Murray)
 * The names given by Ernest Shackleton to his dogs included Slippery, Slobbers, Satan, Painful, Swanker, Bomber and Bob. (Harkin)
 * According to a recent theory, Stonehenge was built as a part of a team building exercise. (Schreiber)
-Utah has a 106 acre forest that is made out of one tree, Pando. (Ptaszynski)
+* Utah has a 106 acre forest that is made out of one tree, Pando. (Ptaszynski)
 
 # 90. [No Such Thing As The Brilliant Billion][citenote118] (2015-12-04)
 
@@ -854,7 +854,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * The Great Wall of China is held together by sticky rice. (Harkin)
 * The world's largest single-cell organism, <i>Caulerpa taxifolia</i>, can get up to 12 inches long. (Murray)
 * If you are bitten by the boomslang snake you bleed from every orifice. (Ptaszynski)
-Albert Einstein has a social media team. (Schreiber)
+* Albert Einstein has a social media team. (Schreiber)
 
 # 91. [No Such Thing As Apocalypse 1988][citenote119] (2015-12-11)
 
@@ -950,7 +950,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * A New Zealand firm has developed an irrationally angry robot to train telesales staff. (Murray)
 * A fifth of the United States of America's meals are eaten in cars. (Ptaszynski)
 * The most dangerous job in Britain is that of a hairdresser. (Harkin)
-Elvis Presley once started a riot at the end of his show by saying to the crowd: "Girls, I'll see you all backstage." (Schreiber)
+* Elvis Presley once started a riot at the end of his show by saying to the crowd: "Girls, I'll see you all backstage." (Schreiber)
 
 # 100. [No Such Thing As A Zillion and One][citenote132] (2016-02-12)
 
@@ -1184,7 +1184,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * 18th century hairstyles included "The Spaniel's Ears", "Mad Dog" and "The Drowned Chicken". (Murray)
 * The 1959 Formula One championship was won on foot. (Schreiber)
 * The earliest known mention of the balalaika is for someone being arrested for playing one. (Harkin)
-Lemurs and lorises like their liquor as strong as possible. (Ptaszynski)
+* Lemurs and lorises like their liquor as strong as possible. (Ptaszynski)
 
 # 126. [No Such Thing As A Boy Named Blclintn][citenote167] (2016-08-12)
 
@@ -1238,7 +1238,7 @@ Presenters: Alex Bell, Harkin, Ptaszynski and Schreiber
 * When she was prime minister, Margaret Thatcher ordered that all government documents should have slightly different word spacing, so if a letter was leaked to the press they would know who it came from. (Harkin)
 * Duct tape should not be used on ducts. (Bell)
 * Oxford University's first ever professor of chemistry, Robert Plot, believed that fossils were actually frozen urine. (Schreiber)
-Leonardo da Vinci made sculptures out of marzipan and got angry when people ate them. (Ptaszynski)
+* Leonardo da Vinci made sculptures out of marzipan and got angry when people ate them. (Ptaszynski)
 
 # 132. [No Such Thing As A Creepy Weather Forecaster][citenote173] (2016-09-23)
 
@@ -1328,7 +1328,7 @@ Presenters: Harkin, Murray, Schreiber and Ptaszynski
 * The word "<a href="https://en.wiktionary.org/wiki/wow" class="extiw ext-link" title="wiktionary:wow" rel="nofollow" target="_blank">wow</a>" has been popular in Scotland for 400 years before it caught on in the rest of the English speaking world. (Harkin)
 * At least 61 species live in elephant footprints. (Ptaszynski)
 * The original edition of <i>Wisden Cricketers' Almanack</i> was 112 pages long, and because the author wasn't sure what to put in it, was padded it out with the accounts of the trial of Charles I. (Schreiber)
-Fossilised poo is worth more of if it has what one collector refers has called: "The classic poo look." (Murray)
+* Fossilised poo is worth more of if it has what one collector refers has called: "The classic poo look." (Murray)
 
 # 142. [No Such Thing As As Edward Bin Bag Hands][citenote186] (2016-12-02)
 
@@ -1482,7 +1482,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * Scientists can now predict when someone is going to fall over three weeks before it happens. (Schreiber)
 * When he became president, Lyndon B. Johnson installed a special shower in the White House that fired a jet directly at his penis. (Harkin)
 * Rejected names for British storms include Baldrick, Noddy, Megatron and Branchwobbler. (Murray)
-Boxer crabs use sea anemones as boxing gloves. (Ptaszynski)
+* Boxer crabs use sea anemones as boxing gloves. (Ptaszynski)
 
 # 156. [No Such Thing As A Limited Edition][citenote203] (2017-03-17)
 
@@ -1518,7 +1518,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * In 1966, the Chinese press reported that a 73-year-old Chairman Mao had swum 15km of the Yangtze river in 65 minutes. That's twice the speed that Michael Phelps has ever swum. (Harkin)
 * Seahorses greet their partners every day to make sure they are still alive. (Murray)
 * Falcon experts put on a special hat when they want to collect falcon semen. (Schreiber)
-Mayan women had to prove they could make cocoa with the right amount of froth before men could marry them. (Ptaszynski)
+* Mayan women had to prove they could make cocoa with the right amount of froth before men could marry them. (Ptaszynski)
 
 # 160. [No Such Thing As A Sausage Jacuzzi][citenote207] (2017-04-14)
 
@@ -1536,7 +1536,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * The person who invented the lie detector, John Augustus Larson, married the first person he interrogated with it. (Ptaszynski)
 * Liechtenstein has roughly two companies for every person who lives there. (Murray)
 * In 47BC there was a giant robot Cleopatra walking the streets of Alexandria squirting milk from her breasts onto the heads of onlookers. (Schreiber)
-Manatees control their buoyancy through flatulence. (Harkin)
+* Manatees control their buoyancy through flatulence. (Harkin)
 
 # 162. [No Such Thing As Catastrophic Shoelaces][citenote210] (2017-04-28)
 
@@ -1680,7 +1680,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * In 1957, America developed a shouting bomb, that would lecture the enemy for three minutes as it dropped from the sky. (Schreiber)
 * In 2017 a book called <i>Forty Minutes Late</i> was returned to a library in San Francisco 100 years late. (Harkin)
 * The person who invented crowd control barriers did so because so many people were flocking to see his giant balloon. (Ptaszynski)
-Volkswagen sells more sausages than cars. (Murray)
+* Volkswagen sells more sausages than cars. (Murray)
 
 # 178. [No Such Thing As A Cup Full of Nessie][citenote229] (2017-08-18)
 
