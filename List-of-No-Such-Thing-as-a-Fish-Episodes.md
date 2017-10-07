@@ -882,17 +882,10 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * When it gets really cold Christmas trees can turn into glass. (Murray)
 * One of the contenders for this year's Christmas charts is a prog rock album by Pope Francis. (Schreiber)
 
-<tr class="vevent" style="text-align:center;background:#F2F2F2">
-<th scope="row" id="ep94" style="text-align:center">94</th>
-<td class="summary" style="text-align:left">"No Such Thing As Sexy Mucus Pajamas"<sup id="cite_ref-124" class="reference"><a href="#citenote124" class="anch-link">[97]</a></sup>
+#94. [No Such Thing As Sexy Mucus Pajamas][citenote124] (2016-01-01)
 
-<td>Harkin, Murray, Ptaszynski and Schreiber
+Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
-<td>1&nbsp;January&nbsp;2016<span style="display:none">&nbsp;(<span class="bday dtstart published updated">2016-01-01</span>)</span>
-
-</tr>
-<tr>
-<td class="description" colspan="4" style="border-bottom:solid 3px #000000">
 * There is a chemical called arsole.
 * In the late 1950 and early 1960s, comics with gorillas on the front cover sold considerably more than comics without them.
 * The 25th Amendment allows US vice-presidents to take over as president when the president becomes incapacitated. It has happened three times, and each time the president was having a colonoscopy.
@@ -913,7 +906,6 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * Ottoman Emperor Abdul Hamid made it illegal to use the words "sibling", "star", "bedbug" and "nose".
 * Once, in order to send paper money through the post, people used to tear the money into two pieces and use the halves separately.
 
-</tr>
 # 95. [No Such Thing As A Millipede Embassy][citenote125] (2016-01-08)
 
 Presenters: Alex Bell, Harkin, Murray and Ptaszynski
@@ -1395,7 +1387,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * The German word for "squirrel" literally means "nut croissant".
 * A kangaroo licks its arms to stay cool.
 
-# Special 3 [No Such Thing As A Fish: Extra Bits][cite_ref-192] (2016-12-30)
+# Special 3 [No Such Thing As A Fish: Extra Bits][citenote192] (2016-12-30)
 
 Presenters: Alex Bell, Piers Fletcher, Harkin, Anne Miller, Murray, Ptaszynski and Schreiber
 
@@ -1563,7 +1555,7 @@ Presenters: Harkin, John Hodgman, Murray, Ptaszynski and Schreiber
 * The area of Australia owned by British people is larger than Britain. (Murray)
 * In the first half of the 20th century, multiple countries considered draining the Mediterranean Sea. (Ptaszynski)
 
-# 164. [No Such Thing As A Poo Powered Plane][citenote213] (2017-05-11)
+# 164. [No Such Thing As A Poo Powered Plane][citenote212] (2017-05-11)
 
 Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
