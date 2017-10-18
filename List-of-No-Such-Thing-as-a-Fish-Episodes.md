@@ -1722,18 +1722,35 @@ Presenters: Alex Bell, Murray, Ptaszynski and Schreiber
 
 Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 
-* The curator of the <a href="/en/British_Lawnmower_Museum" class="int-link tooltipstered">British Lawnmower Museum</a> is allergic to grass. (Hazeley)
+* The curator of the British Lawnmower Museum is allergic to grass. (Hazeley)
 * Jimmy Carter once gave a speech in Poland where he accidentally said he wanted to have sex with all Polish people. (Ptaszynski)
 * Narcissists don't like looking at themselves. (Schreiber)
-* Clenching one's buttocks is a technique <a href="/en/Christie" class="mw-disambig int-link" title="Christie">Christie</a>'s auctioneers are taught to stop their hands shaking. (Murray)
+* Clenching one's buttocks is a technique Christie's auctioneers are taught to stop their hands shaking. (Murray)
 
 # 183. No Such Thing As A Bouncy Theatre
 
+* 1% of the entire planet's wood supply is turned into Ikea furniture (Alex)
+* The Nazca people would employ someone to walk around with a dead fox on their head (Harkin)
+* Instead of going outside, the painter Gainsborough painted outdoor scenes by making a little model with moss and broccoli. (Murray)
+* The US Navy's submarines are starting to control their periscopes with Xbox controllers (Schreiber)
+
 # 184. No Such Thing As Dinosaur Diaries
+
+* Avril Lavigne is the celebrity most likely to give you a virus. (Harkin)
+* There is a type of dinosaur which is almost always found on its back. (Murray)
+* Snakes that eat snakes can eat snakes that are 139% of their body length. (Schreiber)
+* Medieval street performers multiplied numbers together for entertainment. (Ptaszynski)
 
 # 185. No Such Thing As Scottish Snow
 
+* Unity Mitford was the only person to be BFFs with Churchill and Hitler (Cariad Lloyd)
+* In the 1920s, doctors prescribed intentionally terrifying flights on aeroplanes to die deafness (Ptaszynski)
+* There is a patch of snow in Scotland that feel eleven years ago and just melted this week (Harkin)
+* The first person ever to use the word "spongecake" was Jane Austen (Schreiber)
 
+186. No such thing as Russian hacking in the cockroach election
+
+* Humans should be able to sense magnetic fields (Alice)
 
 
 
