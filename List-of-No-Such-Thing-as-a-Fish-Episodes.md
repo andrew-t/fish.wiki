@@ -1751,7 +1751,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 186. No such thing as Russian hacking in the cockroach election
 
 * Humans should be able to sense magnetic fields (Alice)
-
+* The army has tanks that carry fold-out bridges for when they meet a river they can't cross. (Ptaszynski)
+* A new law in Oregon has banned a game called Big Injun. There is no evidence anyone has played Big Injun since the 1950s,
+ and no living person appears to know the rules. (Harkin)
 
 
 [citenoteAboutNoSuchThingasaFish1]: http://qi.com/podcast/podcast-about/ "QI Podcast"
