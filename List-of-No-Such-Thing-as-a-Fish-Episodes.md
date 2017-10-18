@@ -1744,8 +1744,8 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 185. No Such Thing As Scottish Snow
 
 * Unity Mitford was the only person to be BFFs with Churchill and Hitler (Cariad Lloyd)
-* In the 1920s, doctors prescribed intentionally terrifying flights on aeroplanes to die deafness (Ptaszynski)
-* There is a patch of snow in Scotland that feel eleven years ago and just melted this week (Harkin)
+* In the 1920s, doctors prescribed intentionally terrifying flights on aeroplanes to cure deafness (Ptaszynski)
+* There is a patch of snow in Scotland that fell eleven years ago and just melted this week (Harkin)
 * The first person ever to use the word "spongecake" was Jane Austen (Schreiber)
 
 # 186. No such thing as Russian hacking in the cockroach election
