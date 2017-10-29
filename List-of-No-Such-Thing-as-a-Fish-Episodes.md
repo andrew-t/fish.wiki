@@ -1754,6 +1754,13 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The army has tanks that carry fold-out bridges for when they meet a river they can't cross. (Ptaszynski)
 * A new law in Oregon has banned a game called Big Injun. There is no evidence anyone has played Big Injun since the 1950s,
  and no living person appears to know the rules. (Harkin)
+* African wild dogs have a sneeze-based voting system. (Murray)
+
+# 187. No such thing as an ant on its gap year
+* When a prince in the Byzantine empire was ready to marry, court officials would walk around the land with an imperial shoe which they used to check the foot size of potential princesses. (Harkin)
+* China has built an exact replica of an Austrian village so that tourists don't have to fly all the way to Austria. (Anna)
+* Ants have self control. (Murray)
+* When filming the famous hill scene at the beginning of The Sound Of Music, the helicopter downdraught would knock Julie Andrews over after each take. (Alex)
 
 
 [citenoteAboutNoSuchThingasaFish1]: http://qi.com/podcast/podcast-about/ "QI Podcast"
