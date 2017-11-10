@@ -1762,6 +1762,12 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Ants have self control. (Murray)
 * When filming the famous hill scene at the beginning of The Sound Of Music, the helicopter downdraught would knock Julie Andrews over after each take. (Alex)
 
+# 188. No such thing as a mouth-propelled grenade
+* Mo Farah has only one Guinness World Record, and it is in the one-hundred meter sack race. (Harkin)
+* The inside of a Kit-Kat is made of more Kit-Kats. (Murray)
+* The first hamsters to come to the UK arrived in a coat pocket. (Anna)
+* An effective way to treat snoring is to regularly play the didgeridoo. (Dan)
+* The North-East has the greatest variety of ginger hair in the world, with forty-seven shades. (Jess)
 
 [citenoteAboutNoSuchThingasaFish1]: http://qi.com/podcast/podcast-about/ "QI Podcast"
 [citenote2]: http://qi.com/podcast/podcast-episode-001/ "Episode 1"
