@@ -1953,3 +1953,20 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The first hamsters to come to the UK arrived in a coat pocket. (Anna)
 * An effective way to treat snoring is to regularly play the didgeridoo. (Dan)
 * The North-East has the greatest variety of ginger hair in the world, with forty-seven shades. (Jess)
+
+# 189. No Such Thing As A Meringue-utan
+* This year, the phrase "Make America Great Again" adorned half a million hats and one anus.
+* EastEnders star Adam Woodyatt was beaten in the London Marathon this year by a man in a sleeping bag, a woman in a full-body dinosaur suit, and a man carrying a tumble-dryer.
+* The Queen's nickname is Gary.
+* Australian Queensland police successfully lowered crime rates this year by asking victims to stop reporting crimes.
+
+# 190. No Such Thing as a Magic Oven for Chimps
+* Britain exports over fifty thousand boomerangs every year to Australia.
+* The Catalan region does regular checks of websites that end in .cat to check that they're about Catalonia and not about cats.
+* When Wal-Mart opened in Germany, it scrapped its policy of making employees smile at customers because the Germans found it too weird.
+* It is really easy to beat chimpanzees at the game Rock Paper Scissors.
+* Cleaning your teeth is the only time you get to clean your skeleton.
+
+# 191. No such thing as a cannibal squirrel
+* It's easier to speak Dutch if you're drunk.
+* American president Calvin Coolidge used to ride a robot horse inside the White House three times a day.
