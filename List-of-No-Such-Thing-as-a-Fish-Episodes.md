@@ -1507,7 +1507,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
 * Sometimes racing ferrets fall asleep half-way along the course. (Murray)
-* According to Venezuelan law, 90% of wheat must be made into loaves of bread ratter than cakes or pastries. (Harkin)
+* According to Venezuelan law, 90% of wheat must be made into loaves of bread rather than cakes or pastries. (Harkin)
 * GCHQ has an internal ghost hunting club. (Ptaszynski)
 * There are washing machines in India that have a button specifically for curry stains. (Schreiber)
 
@@ -1970,3 +1970,49 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 191. No such thing as a cannibal squirrel
 * It's easier to speak Dutch if you're drunk.
 * American president Calvin Coolidge used to ride a robot horse inside the White House three times a day.
+* A member of Iceland's Pirate Party just injured her eye and had to appear on TV wearing an eyepatch.
+* The man who invented email later changed career to become a sheep's semen importer.
+* The inventor of the bra had a pet whippet named Clitoris.
+
+# 192
+* Mountains are partly shaped by salmon
+* The oldest surviving Sooty puppet has just been bought at auction, and it was bought by Sooty.
+* When King George VI married the Queen Mother, the Archbishop of Canterbury wouldn't let them broadcast the ceremony on the radio in case people listened in the pub without removing their hats.
+* The Brazilian frog known as the Pumpkin Toadlet has a mating call that can be heard by every animal out there except for one: other Pumpkin Toadlets.
+* British Army soldiers can wear the same underwear for three months straight.
+
+# 192
+* The leading investigator of the Trump-Russian investigation is called Bobby Threesticks.
+* Donald Trump this year confused Theresa May with a glamour model.
+* An Archbishop in Sicily has banned Mafia members from being godfathers.
+* The Bank of England's gym lockers didn't accept the new £1 coins.
+
+# 193
+* It used to be thought that you couldn't testify in court if you'd seen a crime through a window.
+* American pioneering explorers Lewis and Clark have been tracked via their poo.
+* The authors Thomas Hardy, Rudyard Kipling and Joseph Conrad have all written books the size of postage stamps.
+* Army ant nests are made of other army ants.
+
+# 194
+* Michigan banned plastic bag bans.
+* In Italy, fishermen went on strike to protest against extremely intelligent dolphins.
+* In China, Winnie the Pooh was censored because he looks too similar to Xi Jinping, the President.
+* In 1766, there was a cheese riot in Nottingham where the mayor of Nottingham was knocked over by a large cheese.
+* Baby robins sometimes eat so many caterpillars they turn green.
+* The Russian communist leader Vladimir Lenin spoke with an Irish accent.
+* In Japan, if you make a mistake at work you can hire someone to get told off by your boss, so you don't have to.
+
+# 195
+* This year, a zookeeper performed mouth-to-mouth on an aardvark for an hour.
+* The CIA has hacking programmes called Panda Poke, Panda Flight and Panda Sneeze.
+* A hotel called the Niagara had to close because it was flooded.
+* The first loop-the-loop rollercoaster closed because so many riders were passing out.
+* America has a national grocery bay packing competition.
+* One of the things you need to know in order to become a British Citizen is who introduced shampoo to the United Kingdom.
+* If your metabolism was as fast as a hummingbird's, you'd need to drink a can of Coke every minute to stay alive.
+
+# 196
+* Two thousand bees were stolen in Beeston this year.
+* Game of Thrones has set a world record for most stuntmen on fire at the same time.
+* The telephone dialling code for Cape Canaveral, the famous rocket-launch site, is 3-2-1.
+* The world's largest honey bees make hallucinogenic honey, and you're only allowed to collect this honey if you've had a specific dream.
