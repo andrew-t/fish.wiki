@@ -2016,3 +2016,10 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Game of Thrones has set a world record for most stuntmen on fire at the same time.
 * The telephone dialling code for Cape Canaveral, the famous rocket-launch site, is 3-2-1.
 * The world's largest honey bees make hallucinogenic honey, and you're only allowed to collect this honey if you've had a specific dream.
+* The man who invented the pink flamingo garden ornament dressed in matching clothes with his wife for 35 years.
+* When Winston Churchill made his first radio address to the people of occupied France, he had his male French coach sitting on his lap.
+* Meghan Markle's ancestors were executed by Prince Harry's ancestors.
+
+# 197
+* As well as getting a visit from Santa Claus at Christmas, Icelanders also get a visit from the spoon-licker, the door-sniffer and the sausage-swiper.
+* An ancient Greek form of contraception was a suppository made of frankincense, myrrh and blister beetles.
