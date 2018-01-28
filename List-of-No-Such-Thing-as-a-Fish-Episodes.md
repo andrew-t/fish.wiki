@@ -2024,3 +2024,4 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * As well as getting a visit from Santa Claus at Christmas, Icelanders also get a visit from the spoon-licker, the door-sniffer and the sausage-swiper.
 * An ancient Greek form of contraception was a suppository made of frankincense, myrrh and blister beetles.
 * Oregon has twelve times as many Christmas trees as humans.
+* The man who brought the phrase "Merry Christmas" to English was also the first Englishman to use the word "Prosecco".
