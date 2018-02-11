@@ -2010,6 +2010,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * America has a national grocery bay packing competition.
 * One of the things you need to know in order to become a British Citizen is who introduced shampoo to the United Kingdom.
 * If your metabolism was as fast as a hummingbird's, you'd need to drink a can of Coke every minute to stay alive.
+* In 1993, San Francisco held a referendum over whether police officer Bob Geary was allowed to patrol while carrying a ventrilloquist's dummy called Brendan O'Smartie.
 
 # 196
 * Two thousand bees were stolen in Beeston this year.
@@ -2025,3 +2026,8 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * An ancient Greek form of contraception was a suppository made of frankincense, myrrh and blister beetles.
 * Oregon has twelve times as many Christmas trees as humans.
 * The man who brought the phrase "Merry Christmas" to English was also the first Englishman to use the word "Prosecco".
+
+# 198
+* Archaeologists have just dug up, in the middle of the desert, an enormous Sphinx statue. It is believed to be anything up to 95 years old.
+* When British author William Haslet died, his landlady was so keen to re-let his room that she hid his body under the bed while she showed new tenants around.
+* Unicef has a nutrition ambassador called Poopy.
