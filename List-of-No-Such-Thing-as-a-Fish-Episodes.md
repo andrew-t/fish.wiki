@@ -2031,3 +2031,4 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Archaeologists have just dug up, in the middle of the desert, an enormous Sphinx statue. It is believed to be anything up to 95 years old.
 * When British author William Haslet died, his landlady was so keen to re-let his room that she hid his body under the bed while she showed new tenants around.
 * Unicef has a nutrition ambassador called Poopy.
+* The first ever sports bra was two jockstraps.
