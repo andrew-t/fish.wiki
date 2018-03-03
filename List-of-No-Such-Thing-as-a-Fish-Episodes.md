@@ -2032,3 +2032,14 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * When British author William Haslet died, his landlady was so keen to re-let his room that she hid his body under the bed while she showed new tenants around.
 * Unicef has a nutrition ambassador called Poopy.
 * The first ever sports bra was two jockstraps.
+
+# 199
+* Walker's Crisps only source potatoes that are grown far away from golf courses because their factory machines can't distinguish between golf balls and potatoes.
+* During World War I, truces would occasionally be called in the trenches so both sides could yell insults at one another.
+* 14% of all California's firefighters are in prison.
+* Meerkats can turn their bottoms inside-out.
+* Guide runners for sight-impaired runners can't use elasticated tethers at the Paralympics any more, after the Chinese started catapulting their runners across the finish line at the last minute.
+
+# 200
+* In Brussels, there is a commemorative statue to where Peter the Great once vomited.
+* Only one study has ever found that men are better at women at recognising faces. It was a study looking at the recognition of the Transformers.
