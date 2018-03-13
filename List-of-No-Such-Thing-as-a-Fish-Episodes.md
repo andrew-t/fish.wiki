@@ -266,7 +266,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * The first BBC radio presenter with a northern accent, Wilfred Pickles, was given the job to make it more difficult for the Nazis to impersonate news readers. (Harkin)
 * In China, if you want to empty a building of people, or indeed if you want to end anything, play the song "Going Home" by Kenny G. (Schreiber)
 * The two leading paleontologists of the 19th century, Edward Drinker Cope and Othniel Charles Marsh, used to destroy their fossil sites after excavating them so that their rival couldn't find anything about the site. (Ptaszynski)
-* In the Fulah language, a computer crash is a known as a "hookii", which means: "a cow falling over but not dying". (Murray)
+* In the Fulah language, a computer crash is known as a "hookii", which means: "a cow falling over but not dying". (Murray)
 
 # 31. [No Such Thing As A Snake in My Pie][citenote34] (2014-10-17)
 
