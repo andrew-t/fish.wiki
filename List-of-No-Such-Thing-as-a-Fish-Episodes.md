@@ -1615,7 +1615,7 @@ Presenters: Alex Bell, Harkin, Murray, Ptaszynski
 Presenters: Alex Bell, Harkin, Murray, Ptaszynski
 
 * Early ice skating rinks stank of pig fat. (Murray)
-* In 1912, the Toronto government ran a flyswatting competition. It was won by a 12-year-old girl who killed 500,000 flies.(Ptaszynski)
+* In 1912, the Toronto government ran a flyswatting competition. It was won by a 12-year-old girl who killed 500,000 flies. (Ptaszynski)
 * When animating <i>One Hundred and One Dalmatians</i>, Disney photocopied the dogs. (Bell)
 * Seeds have brains. (Harkin)
 
