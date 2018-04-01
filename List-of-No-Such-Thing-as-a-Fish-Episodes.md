@@ -1328,7 +1328,7 @@ Presenters: Harkin, Murray, Schreiber and Ptaszynski
 * The word "<a href="https://en.wiktionary.org/wiki/wow" class="extiw ext-link" title="wiktionary:wow" rel="nofollow" target="_blank">wow</a>" has been popular in Scotland for 400 years before it caught on in the rest of the English speaking world. (Harkin)
 * At least 61 species live in elephant footprints. (Ptaszynski)
 * The original edition of <i>Wisden Cricketers' Almanack</i> was 112 pages long, and because the author wasn't sure what to put in it, was padded it out with the accounts of the trial of Charles I. (Schreiber)
-* Fossilised poo is worth more of if it has what one collector refers has called: "The classic poo look." (Murray)
+* Fossilised poo is worth more of if it has what one collector has called: "The classic poo look." (Murray)
 
 # 142. [No Such Thing As As Edward Bin Bag Hands][citenote186] (2016-12-02)
 
