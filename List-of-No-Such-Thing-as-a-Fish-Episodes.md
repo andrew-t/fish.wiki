@@ -941,7 +941,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * Even though we are not sure if it exists, the possible Planet Nine is the most planety planet of all the planets. (Schreiber)
 * The first use of the word "snowmageddon" came in the same press release as for the apology for the first use of the word "snowmageddon". (Harkin)
 * The week this podcast was recorded, the largest known prime number ever discovered was found. It would have been discovered in September 2015, but the computer which found it forgot to tell anybody. (Murray)
-* In a press released for the new English language test for migrants, the British government misspelt the word "language". (Ptaszynski)
+* In a press release for the new English language test for migrants, the British government misspelt the word "language". (Ptaszynski)
 
 # 99. [No Such Thing As Bread Civilians][citenote131] (2016-02-05)
 
