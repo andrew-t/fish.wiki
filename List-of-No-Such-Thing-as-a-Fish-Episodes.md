@@ -2045,3 +2045,4 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Only one study has ever found that men are better than women at recognising faces. It was a study looking at the recognition of the Transformers.
 * There is a woman whose job for the last thirty years has been squatting above the Queen's throne so the TV cameras can get their angle right.
 * US President Jimmy Carter once sent the nuclear launch codes to his dry cleaner.
+* The game Cluedo was invented by A Pratt from Birmingham.
