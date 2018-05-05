@@ -2042,4 +2042,6 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 
 # 200
 * In Brussels, there is a commemorative statue to where Peter the Great once vomited.
-* Only one study has ever found that men are better at women at recognising faces. It was a study looking at the recognition of the Transformers.
+* Only one study has ever found that men are better than women at recognising faces. It was a study looking at the recognition of the Transformers.
+* There is a woman whose job for the last thirty years has been squatting above the Queen's throne so the TV cameras can get their angle right.
+* US President Jimmy Carter once sent the nuclear launch codes to his dry cleaner.
