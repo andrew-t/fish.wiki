@@ -2046,3 +2046,8 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * There is a woman whose job for the last thirty years has been squatting above the Queen's throne so the TV cameras can get their angle right.
 * US President Jimmy Carter once sent the nuclear launch codes to his dry cleaner.
 * The game Cluedo was invented by A Pratt from Birmingham.
+
+# 201
+* In the annual Lady Godiva parade, which famously celebrates a lady who rode naked through Coventry, not only does the rider always wear clothes, but one year even the horse wore trousers.
+* The worst basketball coach in the history of the University of Kansas was James Nasmith, the man who invented basketball.
+* Blowing out the candles on a birthday cake increases the number of bacteria on it by 1400%
