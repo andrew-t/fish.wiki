@@ -2051,3 +2051,4 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In the annual Lady Godiva parade, which famously celebrates a lady who rode naked through Coventry, not only does the rider always wear clothes, but one year even the horse wore trousers.
 * The worst basketball coach in the history of the University of Kansas was James Nasmith, the man who invented basketball.
 * Blowing out the candles on a birthday cake increases the number of bacteria on it by 1400%
+* The first person to swim the Atlantic said "never again" as soon as he was finished. He is now planning to swim the Pacific.
