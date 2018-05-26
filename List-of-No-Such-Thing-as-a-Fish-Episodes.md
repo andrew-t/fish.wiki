@@ -2052,6 +2052,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The new goalie of the ice hockey team, The Belfast Giants, is allergic to ice.
 * After every festival, the founder of Glastonbury has to drive aroung his farm with a giant magnet.
 * During World War II, the owners of Foyles bookshop protected the store from Nazi bombs by covering the roof in copies of Mein Kampf.
+* The French language has seventeen different words for "surrender".
 
 # 202
 * In the annual Lady Godiva parade, which famously celebrates a lady who rode naked through Coventry, not only does the rider always wear clothes, but one year even the horse wore trousers.
