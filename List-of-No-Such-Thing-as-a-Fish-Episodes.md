@@ -2048,7 +2048,14 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The game Cluedo was invented by A Pratt from Birmingham.
 
 # 201
+* King Ferdinand of Bulgaria was so scared of being murdered on the Orient Express that he locked himself in the toliet.
+* The new goalie of the ice hockey team, The Belfast Giants, is allergic to ice.
+* After every festival, the founder of Glastonbury has to drive aroung his farm with a giant magnet.
+* During World War II, the owners of Foyles bookshop protected the store from Nazi bombs by covering the roof in copies of Mein Kampf.
+
+# 202
 * In the annual Lady Godiva parade, which famously celebrates a lady who rode naked through Coventry, not only does the rider always wear clothes, but one year even the horse wore trousers.
 * The worst basketball coach in the history of the University of Kansas was James Nasmith, the man who invented basketball.
 * Blowing out the candles on a birthday cake increases the number of bacteria on it by 1400%
 * The first person to swim the Atlantic said "never again" as soon as he was finished. He is now planning to swim the Pacific.
+* Tigers always get in the water backwards because they love swimming but they hate getting their eyes wet.
