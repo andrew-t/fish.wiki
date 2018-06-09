@@ -2060,3 +2060,21 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Blowing out the candles on a birthday cake increases the number of bacteria on it by 1400%
 * The first person to swim the Atlantic said "never again" as soon as he was finished. He is now planning to swim the Pacific.
 * Tigers always get in the water backwards because they love swimming but they hate getting their eyes wet.
+
+#203
+
+* Scientists have finally worked out why the four of us, and all humans, are not constantly leaking
+* The iconic green code at the start of the Matrix movie is made from sushi recipes.
+* The longest ever kayak trip was completed by a man who couldn't swim.
+* Make butterflies use fake sperm to trick each other into thinking they're extra fertile.
+
+# 204
+
+* Due to climate change, nine out of the 21 cities that have hosted the winter Olympics will be too warm to do so by 2050.
+* Canada has a strategic maple syrup reserve, and in 2012 a quarter of the maple syrup in it was stolen.
+* When Russia invaded Finland in 1940, they were so convinced that they would be welcomed with a celebration that they to musical instruments with them as they invaded.
+* Greek gods of the ocean include Poseidon, Triton, Oceanus and Doris.
+
+# 205
+
+* If all the bacteria in the world disappeared, we wouldn't notice for about a week.
