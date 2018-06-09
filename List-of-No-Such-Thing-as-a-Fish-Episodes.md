@@ -2061,7 +2061,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The first person to swim the Atlantic said "never again" as soon as he was finished. He is now planning to swim the Pacific.
 * Tigers always get in the water backwards because they love swimming but they hate getting their eyes wet.
 
-#203
+# 203
 
 * Scientists have finally worked out why the four of us, and all humans, are not constantly leaking
 * The iconic green code at the start of the Matrix movie is made from sushi recipes.
@@ -2078,3 +2078,6 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 205
 
 * If all the bacteria in the world disappeared, we wouldn't notice for about a week.
+* The world's largest wine cellar has tunnels 150 miles long, and it's so big it has to have traffic rules for people who drive through it.
+* Before the settled on the name 'Windsor', surnames that were considered by the royal family included Guelph, Whipper, Wettin, Tudor-Stuart and England.
+* In 2012, thieves stole an entire ski-lift from the Czech Republic.
