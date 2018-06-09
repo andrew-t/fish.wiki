@@ -29,7 +29,7 @@ Presenters: Harkin, Ptaszynski, Schreiber, Alex Edelman and Greg Jenner
 
 Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
-* 30&nbsp;million Chinese people live in caves. (Schreiber)
+* 30 million Chinese people live in caves. (Schreiber)
 * There is a banker in Latvia who will lend you money using your immortal soul as security. (Harkin)
 * For 100 years, almost all maps of Africa contained a mountain range that did not exist, called the Mountains of Kong. (Ptaszynski)
 * Male Pennsylvania grass spiders are more likely to approach a female for sex if she has recently killed and eaten another male. (Murray)
@@ -38,9 +38,9 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
 Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
-* Rats, namely <i>Josephoartigasia monesi</i>, were once the size of hippos. (Ptaszynski)
+* Rats, namely _Josephoartigasia monesi_, were once the size of hippos. (Ptaszynski)
 * During his 27-year reign, Pope John Paul II took over 100 skiing vacations. (Schreiber)
-* 100 years ago a quarter of the residents of New York City would move house on every single 1 May, at exactly 9&nbsp;am. (Harkin)
+* 100 years ago a quarter of the residents of New York City would move house on every single 1 May, at exactly 9am. (Harkin)
 * Nobody knows why we kiss. (Murray)
 
 # 6. [No Such Thing As One Direction in North Korea][citenote7] (2014-04-11)
@@ -101,7 +101,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
 Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
-* If the 2014 version of Godzilla really existed, it would produce 12.9&nbsp;million gallons of urine a day. (Harkin)
+* If the 2014 version of Godzilla really existed, it would produce 12.9 million gallons of urine a day. (Harkin)
 * The real Long John Silver – William Ernest Henley, was the father of the real Wendy Darling – Margaret Henley. (Ptaszynski)
 * The tin foil hat worn by conspiracy theorists to stop the government sending messages into their brains actually has the opposite effect. It amplifies the signal. (Schreiber)
 * Geese sometimes fly upside-down to lose height quickly when they come into land. (Murray)
@@ -230,7 +230,7 @@ Presenters: Harkin, Murray, Ptaszynski, Simon Rich and Schreiber
 * Koko the gorilla, who knows sign language, has owned and cared for three pet cats during her lifetime. (Rich)
 * According to yeti experts it is easier to escape from a female yeti than a male yeti, because females have such long dangling breasts, so before they can chase a human they need to chuck them over their shoulders, otherwise they might trip over them. (Schreiber)
 * The <i>Kama Sutra</i> suggests 64 arts to practice alongside sex including solving word puzzles and teaching birds how to talk. (Harkin)
-* There are more than 15&nbsp;trillion tonnes of water above the Earth at any given moment. (Murray)
+* There are more than 15 trillion tonnes of water above the Earth at any given moment. (Murray)
 
 # 27. [No Such Thing As An Egg and Cress Portsmouth][citenote29] (2014-09-19)
 
@@ -2076,8 +2076,13 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Greek gods of the ocean include Poseidon, Triton, Oceanus and Doris.
 
 # 205
-
 * If all the bacteria in the world disappeared, we wouldn't notice for about a week.
 * The world's largest wine cellar has tunnels 150 miles long, and it's so big it has to have traffic rules for people who drive through it.
 * Before the settled on the name 'Windsor', surnames that were considered by the royal family included Guelph, Whipper, Wettin, Tudor-Stuart and England.
 * In 2012, thieves stole an entire ski-lift from the Czech Republic.
+
+# 206
+* The dome of the Taj Mahal is held together with sugar, fruit juice and egg white.
+* There is an ice-golf championship held each year in Greenland, 600km north of the Arctic Circle. However, because of the constantly shifting ice shelf, no players hold any records on that course, because it changes on a daily basis.
+* In the 14th century you could be executed in France for wearing stripes, because they were the clothing of the devil.
+* Victorian Britain had such a fern mania for so many years that some species were almost completely wiped out.
