@@ -2092,3 +2092,4 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * There is a man in Brazil who has been living in a sandcastle for 22 years. He has to constantly water his house to stop it collapsing.
 * Queen Elizabeth I was a man. According to the Dracula author, Bram Stoker.
 * When a computer tried to come up with romantic messages for Love Hearts sweets, based on existing ones, it came up with "bear wig", "meat mate", "bong lov" and "you are bag".
+* If a human could move their arm one tenth as fast as a mantis shrimp, they could throw a baseball into orbit.
