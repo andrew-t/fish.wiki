@@ -1968,7 +1968,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Cleaning your teeth is the only time you get to clean your skeleton.
 
 # 191. No such thing as a cannibal squirrel
-* It's easier to speak Dutch if you're drunk.
+* It is easier to speak Dutch if you're drunk.
 * American president Calvin Coolidge used to ride a robot horse inside the White House three times a day.
 * A member of Iceland's Pirate Party just injured her eye and had to appear on TV wearing an eyepatch.
 * The man who invented email later changed career to become a sheep's semen importer.
@@ -2057,13 +2057,13 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 202
 * In the annual Lady Godiva parade, which famously celebrates a lady who rode naked through Coventry, not only does the rider always wear clothes, but one year even the horse wore trousers.
 * The worst basketball coach in the history of the University of Kansas was James Nasmith, the man who invented basketball.
-* Blowing out the candles on a birthday cake increases the number of bacteria on it by 1400%
+* Blowing out the candles on a birthday cake increases the number of bacteria on it by 1400%.
 * The first person to swim the Atlantic said "never again" as soon as he was finished. He is now planning to swim the Pacific.
 * Tigers always get in the water backwards because they love swimming but they hate getting their eyes wet.
 
 # 203
 
-* Scientists have finally worked out why the four of us, and all humans, are not constantly leaking
+* Scientists have finally worked out why the four of us, and all humans, are not constantly leaking.
 * The iconic green code at the start of the Matrix movie is made from sushi recipes.
 * The longest ever kayak trip was completed by a man who couldn't swim.
 * Make butterflies use fake sperm to trick each other into thinking they're extra fertile.
@@ -2086,3 +2086,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * There is an ice-golf championship held each year in Greenland, 600km north of the Arctic Circle. However, because of the constantly shifting ice shelf, no players hold any records on that course, because it changes on a daily basis.
 * In the 14th century you could be executed in France for wearing stripes, because they were the clothing of the devil.
 * Victorian Britain had such a fern mania for so many years that some species were almost completely wiped out.
+
+# 207
+* Until the 17th century, mothers hung their babies up on hooks while they worked.
+* There is a man in Brazil who has been living in a sandcastle for 22 years. He has to constantly water his house to stop it collapsing.
+* Queen Elizabeth I was a man. According to the Dracula author, Bram Stoker.
+* When a computer tried to come up with romantic messages for Love Hearts sweets, based on existing ones, it came up with "bear wig", "meat mate", "bong lov" and "you are bag".
