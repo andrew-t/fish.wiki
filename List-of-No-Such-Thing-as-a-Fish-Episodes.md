@@ -431,9 +431,9 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
 Presenters: Victoria Coren Mitchell, Harkin, Miller, Murray, and Schreiber
 
-* Charles Hawtrey hoarded bedsteads, believing that they would help make this fortune. (Coren Mitchell)
+* Charles Hawtrey hoarded bedsteads, believing that they would help make his fortune. (Coren Mitchell)
 * In 1937 you could visit Romford Dog Track and watch cheetahs racing. (Harkin)
-* In 2010 the US Military built a supercomputer using 1,760 PlayStation 3's. (Miller)
+* In 2010 the US Military built a supercomputer using 1,760 PlayStation 3s. (Miller)
 * In 1552 a man in England managed to shoot himself to death using a bow and arrow. (Murray)
 
 # 49. [No Such Thing As A Buff Panda][citenote61] (2015-02-25)
@@ -522,7 +522,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
 * Kaiser Wilhelm II once lost a valuable arms contract for Germany because he slapped Ferdinand I of Bulgaria on the bottom. (Ptaszynski)
-* "Beware of Pickpocket" signs attract pickpockets. (Murray)
+* "Beware of Pickpockets" signs attract pickpockets. (Murray)
 * No-one is quite sure how to pronounce Louis Armstrong's name. (Schreiber)
 * The man who holds the Guinness World Record for the lowest voice can hit notes that are so low only elephants can hear them. (Harkin)
 
@@ -569,7 +569,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * The first ever novel, <i>The Tale of Genji</i>, ended mid-sentence. (Ptaszynski)
 * J.R.R. Tolkien and C.S. Lewis both once went to a party dressed as polar bears. It was not a fancy dress party. (Harkin)
 * Agatha Christie thought that Hercule Poirot was a, "detestable, bombastic, tiresome, egocentric, little creep". (Murray)
-* Before inventing television John Logie Baird's invented a pair of socks to wear underneath your usual pair of socks. (Schreiber)
+* Before inventing television, John Logie Baird invented a pair of socks to wear underneath your usual pair of socks. (Schreiber)
 
 # 64. [No Such Thing As An Honest Saiga][citenote80] (2015-06-05)
 
@@ -604,7 +604,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
 * Guantanamo Bay has a gift shop. (Schreiber)
 * The Natural History Museum, London is turning moths gay to stop them from destroying the exhibits. (Ptaszynski)
-* The word "<a href="https://en.wiktionary.org/wiki/marvellous" class="extiw ext-link" title="wiktionary:marvellous" rel="nofollow" target="_blank">marvellous</a>" has fallen in use from 155 times per million twenty years ago, to only 2 times per million today. (Harkin)
+* The word "marvellous" has fallen in use from 155 times per million twenty years ago, to only 2 times per million today. (Harkin)
 * In preparation for the National Day of the People's Republic of China 100,000 pigeons have had anal security checks to make sure they are not carrying anything suspicious. (Murray)
 
 # 68. [No Such Thing As A Friendly Face Fondle][citenote84] (2015-07-03)
@@ -659,7 +659,7 @@ Presenters: Harkin, Miller, Ptaszynski and Schreiber
 * As part of the preparation for the D-Day landings the Allied Forces used condoms to collect soil and sand from the Normandy beaches. (Ptaszynski)
 * Every second at least one star in the universe explodes. (Schreiber)
 * Cannibals in ancient Mexico ate their human flesh with chilli sauce. (Harkin)
-* Dogs are not allowed in Selwyn College, Cambridge, so the master's Basset Hound as been reclassified as a really large cat. (Miller)
+* Dogs are not allowed in Selwyn College, Cambridge, so the master's Basset Hound has been reclassified as a really large cat. (Miller)
 
 # 74. [No Such Thing As A Computer in the Oval Office][citenote91] (2015-08-14)
 
