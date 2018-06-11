@@ -2076,20 +2076,31 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Greek gods of the ocean include Poseidon, Triton, Oceanus and Doris.
 
 # 205
+
 * If all the bacteria in the world disappeared, we wouldn't notice for about a week.
 * The world's largest wine cellar has tunnels 150 miles long, and it's so big it has to have traffic rules for people who drive through it.
 * Before the settled on the name 'Windsor', surnames that were considered by the royal family included Guelph, Whipper, Wettin, Tudor-Stuart and England.
 * In 2012, thieves stole an entire ski-lift from the Czech Republic.
 
 # 206
+
 * The dome of the Taj Mahal is held together with sugar, fruit juice and egg white.
 * There is an ice-golf championship held each year in Greenland, 600km north of the Arctic Circle. However, because of the constantly shifting ice shelf, no players hold any records on that course, because it changes on a daily basis.
 * In the 14th century you could be executed in France for wearing stripes, because they were the clothing of the devil.
 * Victorian Britain had such a fern mania for so many years that some species were almost completely wiped out.
 
 # 207
+
 * Until the 17th century, mothers hung their babies up on hooks while they worked.
 * There is a man in Brazil who has been living in a sandcastle for 22 years. He has to constantly water his house to stop it collapsing.
 * Queen Elizabeth I was a man. According to the Dracula author, Bram Stoker.
 * When a computer tried to come up with romantic messages for Love Hearts sweets, based on existing ones, it came up with "bear wig", "meat mate", "bong lov" and "you are bag".
 * If a human could move their arm one tenth as fast as a mantis shrimp, they could throw a baseball into orbit.
+
+# 208
+
+* The Victorian Soldier Major Charles Bendiar once braved enemy fire to get an egg from a tree, then held it in his mouth while he climbed down, and on finding that it was stuck inside his mouth, removed one of his teeth to free it.
+* If a woman left her husband in 18th Century England, the husband would often put a lost and found advert in the local newspaper.
+* There is a bell that has been ringing in Oxford non-stop for 178 years.
+* King Edward VII had a liqueur invented specifically for him to drink while driving.
+* In 2005, Baboo, a male red panda at Birmingham Nature Centre in Birmingham, escaped. He was subsequently named Brummie of the Year.
