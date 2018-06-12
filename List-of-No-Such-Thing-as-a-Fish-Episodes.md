@@ -2112,3 +2112,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Thomas Edison tested over 1,600 different materials to find the right filament for the inside of his light bulbs, including fishing lines, cardboard and hairs from the red beard of an old friend.
 * It is only worth leaning over to pick up a 1p coin if you can do it in less than three seconds.
 * Glasgow was once voted the friendliest and most dangerous city in the UK in the same year.
+
+# 210
+
+* The first hydraulic lift was invented to carry sheep onto a roof.
+* Pope Leo XIII was once the face of a wine and cocaine cocktail.
+* Tunnocks Teacakes aren't allowed in RAF planes in case they explode.
+* When Louis XIV, the French king, needed an operation, his doctor was so nervous that he practice it on 75 people beforehand, many of whom did not have the condition the operation was meant to cure.
+* In 2004, a boat capsized in Texas because all the people on board ran to one side to get a glimpse of a nudist beach they were passing. All 60 passengers ended up in the water.
