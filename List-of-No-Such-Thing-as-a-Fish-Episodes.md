@@ -2104,3 +2104,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * There is a bell that has been ringing in Oxford non-stop for 178 years.
 * King Edward VII had a liqueur invented specifically for him to drink while driving.
 * In 2005, Baboo, a male red panda at Birmingham Nature Centre in Birmingham, escaped. He was subsequently named Brummie of the Year.
+
+# 209
+
+* When a very large star quietly turns into a black hole without the usual explosion, the official term used by astronomers is a Massive Fail.
+* Levi jeans are set on fire before they are sold.
+* Thomas Edison tested over 1,600 different materials to find the right filament for the inside of his light bulbs, including fishing lines, cardboard and hairs from the red beard of an old friend.
+* It is only worth leaning over to pick up a 1p coin if you can do it in less than three seconds.
+* Glasgow was once voted the friendliest and most dangerous city in the UK in the same year.
