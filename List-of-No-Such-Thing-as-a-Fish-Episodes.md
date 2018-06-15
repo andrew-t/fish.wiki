@@ -1625,7 +1625,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
 * The Icelandic version of Agatha Christie's <i>Lord Edgware Dies</i> took over ten years to complete because the translator could not work out how to translate two words. (Schreiber)
 * Out of the 360 million Camemberts made every year, less than 1% are actually Camembert. (Harkin)
-* Norway's coastline is so long that if you took a piece of string along it and stretched it out, it run along the whole planet 2.5 times. (Murray)
+* Norway's coastline is so long that if you took a piece of string along it and stretched it out, it would run along the whole planet 2.5 times. (Murray)
 * Beef stroganoff is named after the great-grandson of the person who brought human chess to Russia. (Ptaszynski)
 
 # 172. [No Such Thing As A Cat-a-Cops Cartoon][citenote222] (2017-07-07)
