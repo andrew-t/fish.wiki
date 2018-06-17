@@ -2120,3 +2120,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Tunnocks Teacakes aren't allowed in RAF planes in case they explode.
 * When Louis XIV, the French king, needed an operation, his doctor was so nervous that he practice it on 75 people beforehand, many of whom did not have the condition the operation was meant to cure.
 * In 2004, a boat capsized in Texas because all the people on board ran to one side to get a glimpse of a nudist beach they were passing. All 60 passengers ended up in the water.
+
+# 211
+
+* Unmarried people are more likely to fall down stairs than married people. And previously married people fall down more than both of them.
+* There was a tanning salon in Saint Andrew's called Sun Tan Drew's.
+* During the Second World War, the US government considered making all American shoes deliberately ugly.
+* The etiquette experts Debrett's run classes that teach five-year-olds to have strong handshakes and navigate dinner parties.
+* A the first Robot Olympics held in 1990 in Glasgow, the English competitor was disqualified from the climbing event because of "inappropriate behaviour in front of children". It tried to mount the Russian robot.
