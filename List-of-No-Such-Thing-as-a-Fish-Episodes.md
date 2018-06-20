@@ -2128,3 +2128,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * During the Second World War, the US government considered making all American shoes deliberately ugly.
 * The etiquette experts Debrett's run classes that teach five-year-olds to have strong handshakes and navigate dinner parties.
 * A the first Robot Olympics held in 1990 in Glasgow, the English competitor was disqualified from the climbing event because of "inappropriate behaviour in front of children". It tried to mount the Russian robot.
+
+# 212
+
+* There are a number of chickens in California that have their own personal chefs.
+* The Victorian cat-burglar Charles Peace could supposedly disguise himself just by changing the shape of his face.
+* If the British treated their monarch the way that the Ancient Egyptians did, Queen Elizabeth II would have to run around a racetrack every three years to prove she was still fit for the job.
+* People who smuggle drugs one way across the Sahara Desert often smuggle pasta the other way.
+* When filming the battle scenes for Game of Thrones, the fighting was so intense that they had to create a safeword in case someone got hurt. So the safeword for Game of Thrones is "banana".
