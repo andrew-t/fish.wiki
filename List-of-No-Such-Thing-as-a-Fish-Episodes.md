@@ -2173,3 +2173,4 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In 1860 there was a woman in Paris who made a living by blowing the noses of war veterans who had lost their arms in battle.
 * When avocados were first sold in the UK, they came with a leaflet explaining what they were and how to eat them.
 * In the late 90s, Microsoft successfully acquired the extremely valuable domain name windows2000.com from a man called Bob Kerstein. In exchange they gave him bob.com.
+* Astronauts have to re-learn to play the guitar on the space station, because they overshoot the frets due to their weightless arms.
