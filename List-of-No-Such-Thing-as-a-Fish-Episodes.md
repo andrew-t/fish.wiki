@@ -2136,3 +2136,40 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * If the British treated their monarch the way that the Ancient Egyptians did, Queen Elizabeth II would have to run around a racetrack every three years to prove she was still fit for the job.
 * People who smuggle drugs one way across the Sahara Desert often smuggle pasta the other way.
 * When filming the battle scenes for Game of Thrones, the fighting was so intense that they had to create a safeword in case someone got hurt. So the safeword for Game of Thrones is "banana".
+
+#213
+
+* The world record for most beer mats flipped and caught in one hand is held by a man called Mat Hand.
+* Pandas have their own Harvard.
+* The American flag was designed by a 17 year old student, and his teacher gave him a B- for it.
+* The inventor of waterskiing started out being pulled along behind a boat standing on his head on a wooden chair.
+* When Alan Jones won the 1977 Austrian Grand Prix, they didn't have the Australian National Anthem. Instead, a drunk man played Happy Birthday on a trumpet.
+
+# 214
+
+* Blue whales are born backwards, tail first, so they don't down during birth.
+* During the Qing dynasty in China, when the weather got hot in the summer, people would swap their pillows for ceramic ones.
+* Oscar Wilde ate his books as he read them.
+* The New York Police have a casting director for their line-ups.
+
+# 215
+
+* Every competitor at the world's longest dog sled race brings about six hundred spare pairs of shoes with them. And they're for the dogs.
+* 3,000 feet up a mountain in France is a block of sandstone commemorating the exact spot where the author Victor Hugo's parents conceived him.
+* In the event of a zombie apocalypse, only hi one country will survive, and that country is North Korea.
+* The 1930s actor George Arliss once booked himself into the left luggage office at Charing Cross as a parcel on order to escape people who wanted his autograph.
+* Adolf Hitler's brother, Aloha, used to work at the Shelbourne Hotel, Dublin, where he was known as Paddy Hitler.
+
+# 216
+
+* In the 1960s, Brazil and France almost went to war with each other over whether lobsters crawl or swim.
+* In 1350 there was a man called William Standupright, and he annoyed everyone else in his village so much that every single one of them moved away.
+* The man who invented the Australian labradoodle deeply, deeply regrets it.
+* The word "shit-faced" originally meant "having a very small face".
+
+# 217
+
+* The ancient Greeks wiped their bottoms with pebbles.
+* In 1860 there was a woman in Paris who made a living by blowing the noses of war veterans who had lost their arms in battle.
+* When avocados were first sold in the UK, they came with a leaflet explaining what they were and how to eat them.
+* In the late 90s, Microsoft successfully acquired the extremely valuable domain name windows2000.com from a man called Bob Kerstein. In exchange they gave him bob.com.
