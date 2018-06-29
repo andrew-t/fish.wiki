@@ -2158,7 +2158,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * 3,000 feet up a mountain in France is a block of sandstone commemorating the exact spot where the author Victor Hugo's parents conceived him.
 * In the event of a zombie apocalypse, only hi one country will survive, and that country is North Korea.
 * The 1930s actor George Arliss once booked himself into the left luggage office at Charing Cross as a parcel on order to escape people who wanted his autograph.
-* Adolf Hitler's brother, Aloha, used to work at the Shelbourne Hotel, Dublin, where he was known as Paddy Hitler.
+* Adolf Hitler's brother, Alois, used to work at the Shelbourne Hotel, Dublin, where he was known as Paddy Hitler.
 
 # 216
 
