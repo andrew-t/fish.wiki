@@ -2174,3 +2174,10 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * When avocados were first sold in the UK, they came with a leaflet explaining what they were and how to eat them.
 * In the late 90s, Microsoft successfully acquired the extremely valuable domain name windows2000.com from a man called Bob Kerstein. In exchange they gave him bob.com.
 * Astronauts have to re-learn to play the guitar on the space station, because they overshoot the frets due to their weightless arms.
+
+# 218
+* In an attempt to work out who the murderer in Charles Dickens's last, unfinished novel was, the main character was put on trial?
+* In the past ten years, the number of registered pinball players worldwide has gone from 500 to over 10,000.
+* The Victorians had better reaction times than we do today.
+* The first people to live on the moon might be cavemen.
+
