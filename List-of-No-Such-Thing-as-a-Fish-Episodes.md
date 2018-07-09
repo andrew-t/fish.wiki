@@ -2181,3 +2181,20 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The Victorians had better reaction times than we do today.
 * The first people to live on the moon might be cavemen.
 
+# 219
+* In Singapore, pet fishp have plastic surgeons.
+* According to scientists, you are more likely to win the Tour de France of you are good looking.
+* In the 19th century, setting type for newspapers was a competitive sport.
+* Britain exports fresh air to China.
+
+# 220
+* Usain Bolt could fly on Titan.
+* In 1604, one of King James I's grooms rode from London to York and back five times in the space of five days for a bet
+* There are species of wasps the size of amoebae
+* When pétanque players get into fights, it is known in the French press as "bouliganism".
+
+# 221
+* Austria qualified for the 1938 World Cup, but then had to withdraw because it stopped existing as a country.
+* This year, Argentina's football association gave its players a World Cup Manual with a chapter on how to pick up Russian women.
+* Scientists have invented anti-diving shinpads.
+* In April, police in Lima seized over 20,000 counterfeit Panini football sticker albums with a street value of $350,000.
