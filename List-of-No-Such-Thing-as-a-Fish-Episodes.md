@@ -2236,4 +2236,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In sacred Moche combat, the aim was not to kill your opponent but to knock his hat off. And the loser didn't get off that easily, though, because he would immediately be sacrificed.
 * Pseudonyms that Elton John has used when checking into a hotel include Sir Binky Poodleclip, Judas Fart, and the Marquis of Minge.
 
-
+# 228
+* The first hot-air balloon flight in Bristol was indoors.
+* In "Rage Rooms", where people pay to smash things up, the things people want to smash up the most are printers.
+* One of the first things that McDonald's founder Ray Krok did when he bought the baseball team San Diego Padres was to sign a player called Big Mac.
