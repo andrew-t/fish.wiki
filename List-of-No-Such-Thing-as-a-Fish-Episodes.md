@@ -2007,7 +2007,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The CIA has hacking programmes called Panda Poke, Panda Flight and Panda Sneeze.
 * A hotel called the Niagara had to close because it was flooded.
 * The first loop-the-loop rollercoaster closed because so many riders were passing out.
-* America has a national grocery bay packing competition.
+* America has a national grocery bag packing competition.
 * One of the things you need to know in order to become a British Citizen is who introduced shampoo to the United Kingdom.
 * If your metabolism was as fast as a hummingbird's, you'd need to drink a can of Coke every minute to stay alive.
 * In 1993, San Francisco held a referendum over whether police officer Bob Geary was allowed to patrol while carrying a ventrilloquist's dummy called Brendan O'Smartie.
@@ -2050,7 +2050,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 201
 * King Ferdinand of Bulgaria was so scared of being murdered on the Orient Express that he locked himself in the toliet.
 * The new goalie of the ice hockey team, The Belfast Giants, is allergic to ice.
-* After every festival, the founder of Glastonbury has to drive aroung his farm with a giant magnet.
+* After every festival, the founder of Glastonbury has to drive around his farm with a giant magnet.
 * During World War II, the owners of Foyles bookshop protected the store from Nazi bombs by covering the roof in copies of Mein Kampf.
 * The French language has seventeen different words for "surrender".
 
@@ -2198,3 +2198,34 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * This year, Argentina's football association gave its players a World Cup Manual with a chapter on how to pick up Russian women.
 * Scientists have invented anti-diving shinpads.
 * In April, police in Lima seized over 20,000 counterfeit Panini football sticker albums with a street value of $350,000.
+
+# 222
+* There was a showman in the 1930s whose act consisted of repeatedly crashing his plane into the ground.
+* Stronger chimps help weaker chimps to cross the road.
+* A new scientific study has shown that people who claim to know a lot of facts don't actually know as many facts as they think they do.
+* In the first major battle of World War I, the soldiers arrived by taxi. And the taxi drivers duly charged the government 70,012 Francs for the journey.
+* The gulf corvena fish has such loud sex that it can deafen dolphins.
+
+# 223
+* The only known modern death due to meteorite was a cow who was hit in the neck in Venezuela in 1972. We didn't know about it for a decade because the farmer ate the cow and used the meteorite as a doorstop.
+* There is a unique species of ant that only lives in ten blocks of New York City. They call it "the Manhattant".
+* The Slinky business almost went bankrupt because the Slinky's inventor kept giving the proceeds away to religious cults.
+* When zebras are running away from a lion, they fart loudly with every stride.
+
+# 224
+* During prohibition in America, the cops responsible for busting speakeasies did so dressed as gravediggers, farmers, statues, opera-goers, cowboys, judges, bums and old Italian matrons.
+* Spider wrestling was banged in the Philippines because children found it more entertaining than going to lessons.
+* There are more people pretending to be Vikings in the game "Vikings: War Of Clans" than there were ever Vikings on Earth.
+* Ozzy Osbourne's 1992 tour was called "No More Tours". His 2018 tour is called "No More Tours 2".
+
+# 225
+* The BBC has sound effects including indisposed chicken, more or less normal chicken, standard orgy and comedy orgy.
+* In the first Olympic marathon in 1896, the same stopwatch was used at the start and finish line, so had to be carried from one to the other, ahead of the runners, by bicycle.
+* In first century Denmark, if you were really rich, you were buried with a chicken. if you were really, really rich, you were buried with a goose.
+* Before magician PT Selbit invented the famous "sawing a woman in half" illusion, his big trick was called The Mighty Cheese, which saw him daring members of the audience onto the stage to try to push over his massive block of cheese.
+
+# 226
+* In 2004, Moscow's politicians were told to stop kissing each other, because it took up valuable time that could be spent having more meetings.
+* The Northern Ireland Assembly building was camouflaged during World War II by covering it in cow manure.
+* According to the best available study, men think about sex between once a day and 388 times a day.
+* In 1565, Pope Pius IV commissioned artist Daniella del Volterra to add to Michaelangelo's Sistine Chapel fresco by painting underwear on all the naked people.
