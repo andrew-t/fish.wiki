@@ -2137,7 +2137,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * People who smuggle drugs one way across the Sahara Desert often smuggle pasta the other way.
 * When filming the battle scenes for Game of Thrones, the fighting was so intense that they had to create a safeword in case someone got hurt. So the safeword for Game of Thrones is "banana".
 
-#213
+# 213
 
 * The world record for most beer mats flipped and caught in one hand is held by a man called Mat Hand.
 * Pandas have their own Harvard.
