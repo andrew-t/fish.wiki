@@ -2229,3 +2229,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The Northern Ireland Assembly building was camouflaged during World War II by covering it in cow manure.
 * According to the best available study, men think about sex between once a day and 388 times a day.
 * In 1565, Pope Pius IV commissioned artist Daniella del Volterra to add to Michaelangelo's Sistine Chapel fresco by painting underwear on all the naked people.
+
+# 227
+* If a lamb starts being born the wrong way up, the farmer pushes it right back up into the womb and gets it to start again.
+* The Netflix category "Gory Canadian Revenge Movies" only has one film in it.
+* In sacred Moche combat, the aim was not to kill your opponent but to knock his hat off. And the loser didn't get off that easily, though, because he would immediately be sacrificed.
+* Pseudonyms that Elton John has used when checking into a hotel include Sir Binky Poodleclip, Judas Fart, and the Marquis of Minge.
+
+
