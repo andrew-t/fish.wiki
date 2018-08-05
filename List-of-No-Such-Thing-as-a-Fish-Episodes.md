@@ -2240,3 +2240,4 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The first hot-air balloon flight in Bristol was indoors.
 * In "Rage Rooms", where people pay to smash things up, the things people want to smash up the most are printers.
 * One of the first things that McDonald's founder Ray Krok did when he bought the baseball team San Diego Padres was to sign a player called Big Mac.
+* The yellow-billed oxpecker bird sleeps in giraffes' armpits.
