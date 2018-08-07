@@ -568,7 +568,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 
 * The first ever novel, <i>The Tale of Genji</i>, ended mid-sentence. (Ptaszynski)
 * J.R.R. Tolkien and C.S. Lewis both once went to a party dressed as polar bears. It was not a fancy dress party. (Harkin)
-* Agatha Christie thought that Hercule Poirot was a, "detestable, bombastic, tiresome, egocentric, little creep". (Murray)
+* Agatha Christie thought that Hercule Poirot was a "detestable, bombastic, tiresome, egocentric, little creep". (Murray)
 * Before inventing television, John Logie Baird invented a pair of socks to wear underneath your usual pair of socks. (Schreiber)
 
 # 64. [No Such Thing As An Honest Saiga][citenote80] (2015-06-05)
