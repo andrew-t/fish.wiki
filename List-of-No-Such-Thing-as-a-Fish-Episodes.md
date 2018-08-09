@@ -2183,7 +2183,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 
 # 219
 * In Singapore, pet fishp have plastic surgeons.
-* According to scientists, you are more likely to win the Tour de France of you are good looking.
+* According to scientists, you are more likely to win the Tour de France if you are good looking.
 * In the 19th century, setting type for newspapers was a competitive sport.
 * Britain exports fresh air to China.
 
