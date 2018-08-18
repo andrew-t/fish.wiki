@@ -2247,3 +2247,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Robert Burns made his own ink out of old beer, lard, elephant tusk and sulphuric acid.
 * Sweden's highest point is now it's second highest, after the top of it melted.
 * When financier William C Ralston modestly refused to allow a town to be named after him, the town instead named itself Modesto
+
+# 230
+* According to a new scientific study, the best way to perform CPR is to do it while humming the Macarena.
+* Donald Trump negotiated an extremely bad deal for himself when he wrote The Art Of The Deal.
+* On the Bayeux Tapestry, you can tell how important someone is by the size of their horse's penis.
+* If you're a sloth, every time you go for a poo, it's more painful than childbirth.
