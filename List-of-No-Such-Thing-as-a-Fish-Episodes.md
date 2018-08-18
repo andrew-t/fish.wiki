@@ -2241,3 +2241,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In "Rage Rooms", where people pay to smash things up, the things people want to smash up the most are printers.
 * One of the first things that McDonald's founder Ray Krok did when he bought the baseball team San Diego Padres was to sign a player called Big Mac.
 * The yellow-billed oxpecker bird sleeps in giraffes' armpits.
+
+# 229
+* The Swiss flush about two million dollars' worth of gold down the toilet every year.
+* Robert Burns made his own ink out of old beer, lard, elephant tusk and sulphuric acid.
+* Sweden's highest point is now it's second highest, after the top of it melted.
+* When financier William C Ralston modestly refused to allow a town to be named after him, the town instead named itself Modesto
