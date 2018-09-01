@@ -2253,3 +2253,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Donald Trump negotiated an extremely bad deal for himself when he wrote The Art Of The Deal.
 * On the Bayeux Tapestry, you can tell how important someone is by the size of their horse's penis.
 * If you're a sloth, every time you go for a poo, it's more painful than childbirth.
+
+# 231
+* The world record for the longest time spent holding one's breath is exactly the same length as this podcast episode.
+* Nikola Tesla was one of the guests at the first ever party with a stripper jumping out of a cake.
+* When in London, Queen Louise of Sweden always carried a card saying "I am the Queen of Sweden", in case she was hit by a bus.
+* Last year in the UK, two eight year olds were caught speeding.
