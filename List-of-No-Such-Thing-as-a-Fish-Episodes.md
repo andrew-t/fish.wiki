@@ -2259,3 +2259,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Nikola Tesla was one of the guests at the first ever party with a stripper jumping out of a cake.
 * When in London, Queen Louise of Sweden always carried a card saying "I am the Queen of Sweden", in case she was hit by a bus.
 * Last year in the UK, two eight year olds were caught speeding.
+
+# 232
+* The legendary sumo wrestler Mainoumi Shūhei injected silicone into his scalp so that he could meet the height requirements to become a sumo.
+* A quarter of all mentions of teeth in the Bible also include the word 'gnashing'.
+* If you bought land in Australia before 1891, you had the legal right to the land stretching all the way to the centre of the Earth.
+* Jumping spiders that wear eyeliner are more likely to be eaten by their mate.
