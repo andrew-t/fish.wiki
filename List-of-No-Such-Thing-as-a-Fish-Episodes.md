@@ -2265,3 +2265,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * A quarter of all mentions of teeth in the Bible also include the word 'gnashing'.
 * If you bought land in Australia before 1891, you had the legal right to the land stretching all the way to the centre of the Earth.
 * Jumping spiders that wear eyeliner are more likely to be eaten by their mate.
+
+# 233
+* On their birthday, every beefeater at the Tower of London gets a gift of a free bottle of Beefeater Gin.
+* The economic activity of the Roman Empire can be measured by studying thousand-year-old ice in Greenland.
+* The umlauts that are used for the band Mötley Crüe are purely decorative. They're not intended to have pronunciation. However, when Mötley Crüe first performed in Germany, the crowd didn't know that, and chanted "/mœtli ˈkʁyːə/!, /mœtli ˈkʁyːə/!"
+* Traditionally, indigenous Hawaiians had personalised chants for their genitals.
