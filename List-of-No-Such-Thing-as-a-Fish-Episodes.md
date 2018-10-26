@@ -2271,3 +2271,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The economic activity of the Roman Empire can be measured by studying thousand-year-old ice in Greenland.
 * The umlauts that are used for the band Mötley Crüe are purely decorative. They're not intended to have pronunciation. However, when Mötley Crüe first performed in Germany, the crowd didn't know that, and chanted "/mœtli ˈkʁyːə/!, /mœtli ˈkʁyːə/!"
 * Traditionally, indigenous Hawaiians had personalised chants for their genitals.
+
+# 234
+* It's very hard for scientists to spot armadillos having sex, because armadillos have sex while running.
+* The Korowai people of New Guinea put grubs in their ears to eat their earwax.
+* The biggest single biomedical laboratory in Europe, designed to encourage scientists to chat more to each other, is so noisy that scientists are actually complaining it's too hard to concentrate.
+* The largest sunflower farm in Ontario has been forced to shut because so many people were taking selfies there.
