@@ -2277,3 +2277,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The Korowai people of New Guinea put grubs in their ears to eat their earwax.
 * The biggest single biomedical laboratory in Europe, designed to encourage scientists to chat more to each other, is so noisy that scientists are actually complaining it's too hard to concentrate.
 * The largest sunflower farm in Ontario has been forced to shut because so many people were taking selfies there.
+
+# 235
+* A message in a bottle that was thrown off the Titanic as it was sinking, was found one year later washed up on a shore in Ireland, only a few miles the home of the man who threw it.
+* The original Mastermind chair was specially modified to have detachable arms "in case a contender is too large to fit between them".
+* One competition at the Highland Games used to be pulling the legs off a cow in order to win a sheep
+* You can cure your arachnophobia by drawing pictures of smiling spiders
