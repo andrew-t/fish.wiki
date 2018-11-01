@@ -2283,3 +2283,15 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The original Mastermind chair was specially modified to have detachable arms "in case a contender is too large to fit between them".
 * One competition at the Highland Games used to be pulling the legs off a cow in order to win a sheep
 * You can cure your arachnophobia by drawing pictures of smiling spiders
+
+# 236
+* In 1903 it was made illegal in Boston to lie down in a canoe
+* Henry VIII once enjoyed a pudding so much that he awarded the woman who made it one of the monasteries that he'd just seized from the Catholic church.
+* Dolphins in the wild have been teaching each other to moonwalk.
+* In medieval Germany, the funniest joke anyone had ever heard involved replacing a flower with a poo
+
+# 237
+* There are whales alive today who were alive before Moby-Dick was written.
+* The European Space Agency has a sound system so loud that if you heard it, it would kill you.
+* South Korean teachers are banned from drinking coffee at school.
+* Facial recognition technology for chickens allows you to pre-order a specific chicken and watch it grow on the farm before it ends up on your plate.
