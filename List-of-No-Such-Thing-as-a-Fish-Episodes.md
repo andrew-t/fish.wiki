@@ -2307,7 +2307,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 
 * The inventor of the Venn diagram also invented a machine that automatically bowls cricket balls.
 * If you want to increase capacity on a cruise ship, you just simply have to cut it in half and add a whole new chunk of ship. 
-* Steven Mangam, Michael Parkinson, Eamonn Holmes, and Cherie Blair have all been dropped from the TV program Who Do You Think You Are, because their ancestry is too boring.
+* Stephen Mangan, Michael Parkinson, Eamonn Holmes, and Cherie Blair have all been dropped from the TV program Who Do You Think You Are, because their ancestry is too boring.
 * Wombats can kill predators by crushing them with their bottoms.
 
 # 240
