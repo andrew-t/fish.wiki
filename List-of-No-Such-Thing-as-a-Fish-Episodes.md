@@ -2321,5 +2321,5 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 
 * Old European malaria remedies included throwing the patient head-first into a bush in the hope that he would get up quickly enough to leave the fever behind.
 * Instead of commissioning new waxworks for their exhibitions, the Bible Walk museum in Ohio repurposes discarded waxworks from around the world instead. As a result, Abel is played by Prince Charles, King Solomon is played by John Travolta, and Jesus is played by Tom Cruise.
-* 
-* 
+* A giraffe with breathing problems can be treated by using a leaf blower.
+
