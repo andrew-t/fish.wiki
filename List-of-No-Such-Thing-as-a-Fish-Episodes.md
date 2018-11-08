@@ -2295,3 +2295,31 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The European Space Agency has a sound system so loud that if you heard it, it would kill you.
 * South Korean teachers are banned from drinking coffee at school.
 * Facial recognition technology for chickens allows you to pre-order a specific chicken and watch it grow on the farm before it ends up on your plate.
+
+# 238
+
+* Scottish poet William McGonnagal's writing was so bad a circus hired him to give poetry readings under the condition that audiences could pelt him with eggs as he read.
+* One third of all the hazelnuts in the world go into Ferrero products.
+* The earliest depicted sofas were five feet high off the ground.
+* The first advert to be shown on Channel 5 was for Chanel No 5.
+
+# 239
+
+* The inventor of the Venn diagram also invented a machine that automatically bowls cricket balls.
+* If you want to increase capacity on a cruise ship, you just simply have to cut it in half and add a whole new chunk of ship. 
+* Steven Mangam, Michael Parkinson, Eamonn Holmes, and Cherie Blair have all been dropped from the TV program Who Do You Think You Are, because their ancestry is too boring.
+* Wombats can kill predators by crushing them with their bottoms.
+
+# 240
+
+* The studio that made A Hard Day's Night demanded the Beatles' voices be dubbed, because they thought Americans wouldn't understand their accents. 
+* Monkeys in Melbourne Zoo are no longer allowed to eat bananas because humans have bred them to have so much sugar that the monkeys were getting obese. 
+* Nobel Prize winner Barry Marshall has developed a belt that sends his stomach rumblings inspired by his son who is a seismologist who makes devices that sense vibrations on the ocean floor. 
+* One building that burned down in the great fire of London was a public toilet that could be used by 128 people at the same time.
+
+# 241
+
+* Old European malaria remedies included throwing the patient head-first into a bush in the hope that he would get up quickly enough to leave the fever behind.
+* Instead of commissioning new waxworks for their exhibitions, the Bible Walk museum in Ohio repurposes discarded waxworks from around the world instead. As a result, Abel is played by Prince Charles, King Solomon is played by John Travolta, and Jesus is played by Tom Cruise.
+* 
+* 
