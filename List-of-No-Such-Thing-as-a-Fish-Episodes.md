@@ -2331,3 +2331,4 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Before he was executed, Walter Raleigh delivered a 45-minute improvised speech telling the crowd about his life.
 * According to a new scientific study, the single most convincing word a human can use to prove that they are a human and not a robot is the word "poop".
 * If you shake your keys at a moth, it thinks you're a bat and drops out of the sky.
+* My dad once held the world distance record for leapfrogging (two-person team). They managed nearly seventeen miles from Hull to Withernsea, East Yorkshire. Set in the early eighties, I think they were probably drunk.
