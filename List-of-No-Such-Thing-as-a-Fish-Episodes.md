@@ -2328,4 +2328,6 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 242
 
 * Three-times memory champion Ben Pridmore is up to his fourth "lucky hat" as he forgot where he left the other three.
-* 
+* Before he was executed, Walter Raleigh delivered a 45-minute improvised speech telling the crowd about his life.
+* According to a new scientific study, the single most convincing word a human can use to prove that they are a human and not a robot is the word "poop".
+* If you shake your keys at a moth, it thinks you're a bat and drops out of the sky.
