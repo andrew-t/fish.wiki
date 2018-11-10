@@ -2320,6 +2320,12 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 241
 
 * Old European malaria remedies included throwing the patient head-first into a bush in the hope that he would get up quickly enough to leave the fever behind.
-* Instead of commissioning new waxworks for their exhibitions, the Bible Walk museum in Ohio repurposes discarded waxworks from around the world instead. As a result, Abel is played by Prince Charles, King Solomon is played by John Travolta, and Jesus is played by Tom Cruise.
+* Instead of commissioning new waxworks for their exhibitions, the Bible Walk museum in Ohio re-purposes discarded waxworks from around the world instead. As a result, Abel is played by Prince Charles, King Solomon is played by John Travolta, and Jesus is played by Tom Cruise.
 * A giraffe with breathing problems can be treated by using a leaf blower.
 * When 3,000 British teenagers were surveyed in 2008, 20% said that they thought Winston Churchill was a fictional character.
+* In 1974 a research scientist, Dr Summerlin, announced that he had successfully transplanted skin from a black mouse onto a white mouse. It was later discovered that he had actually coloured the white mouse in with a black pen.
+
+# 242
+
+* Three-times memory champion Ben Pridmore is up to his fourth "lucky hat" as he forgot where he left the other three.
+* 
