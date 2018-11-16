@@ -2332,3 +2332,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * According to a new scientific study, the single most convincing word a human can use to prove that they are a human and not a robot is the word "poop".
 * If you shake your keys at a moth, it thinks you're a bat and drops out of the sky.
 * My dad once held the world distance record for leapfrogging (two-person team). They managed nearly seventeen miles from Hull to Withernsea, East Yorkshire. Set in the early eighties, I think they were probably drunk.
+
+# 243
+
+* When you went to the toilet on a World War II U-Boat, you had to summon a specially trained member of the crew to flush it after you had been.
+* Alexander Graham Bell taught his dog to say "how are you, Grand-mama?"
+* To stop being eaten by predators, some crustaceans wear disgusting-tasting snails as backpacks.
+* There is a rock band made up entirely of Nasa astronauts called Max Q. The band has a constantly rotating line-up as they can't be sure that all members will be on Earth at the same time.
+* In 2015, France called on its allies for more help in Mali. Luxembourg agreed to double their military presence in the country, and promptly added one more soldier.
