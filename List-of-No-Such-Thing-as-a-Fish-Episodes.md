@@ -2340,3 +2340,10 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * To stop being eaten by predators, some crustaceans wear disgusting-tasting snails as backpacks.
 * There is a rock band made up entirely of Nasa astronauts called Max Q. The band has a constantly rotating line-up as they can't be sure that all members will be on Earth at the same time.
 * In 2015, France called on its allies for more help in Mali. Luxembourg agreed to double their military presence in the country, and promptly added one more soldier.
+
+# 244
+
+* There was a make of toilet paper in Victorian England that was so posh every sheet had a watermark to deter counterfeiters.
+* In 1972, a Canadian DJ held a contest to choose a Canadian national simile like "as American as apple pie". The winning entry was, "as Canadian as possible, under the circumstances".
+* The scholar who first discovered that the Noah's Ark story predates the Bible got so excited by it that he stripped off his clothes and ran naked around the British museum.
+* The rarest frog in England had a distinctive Norfolk accent
