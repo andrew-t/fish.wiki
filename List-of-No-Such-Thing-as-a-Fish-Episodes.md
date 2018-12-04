@@ -2347,3 +2347,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In 1972, a Canadian DJ held a contest to choose a Canadian national simile like "as American as apple pie". The winning entry was, "as Canadian as possible, under the circumstances".
 * The scholar who first discovered that the Noah's Ark story predates the Bible got so excited by it that he stripped off his clothes and ran naked around the British museum.
 * The rarest frog in England had a distinctive Norfolk accent
+
+# 245
+
+* Australia's first police force was made up of Australia's twelve best-behaved convicts
+* In the first newspaper crosswords, the answers did not have to be actual words.
+* In the German Renaissance, it was briefly fashionable for women to have themselves painted as a biblical character halfway through decapitating a man.
+* Mice can't hear their own footsteps.
+* There was a British man who changed his name to Tim P-P-P-P-P-P-P-P-Price just so telemarketers would have trouble pronouncing it.
