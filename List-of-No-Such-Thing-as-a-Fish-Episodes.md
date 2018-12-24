@@ -2355,3 +2355,15 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In the German Renaissance, it was briefly fashionable for women to have themselves painted as a biblical character halfway through decapitating a man.
 * Mice can't hear their own footsteps.
 * There was a British man who changed his name to Tim P-P-P-P-P-P-P-P-Price just so telemarketers would have trouble pronouncing it.
+
+# 246
+* There is a special language in Papua New Guinea that is only used when gathering nuts
+* The man who worked out who to stop soft cheese going mouldy came from a place called Molde
+* When Charles Darwin submitted On The Origin Of Species to his publisher, the publisher suggested he should rewrite it exclusively about pigeons.
+* King Louis XIII of France had a royal anagrammist.
+
+# 247
+* The most experienced sailor aboard Captain Cook's first voyage was a goat.
+* For 150 years, Shakespeare's play The Tragedy Of King Lear had a happy ending
+* Some advertisers have started putting single pixels on mobile phone ads, so you think it's dust, try to wipe it off, and accidentally click on the advert.
+* One of the most popular celebrities in London, in 1860, was an oyster who could whistle.
