@@ -2367,3 +2367,30 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * For 150 years, Shakespeare's play The Tragedy Of King Lear had a happy ending
 * Some advertisers have started putting single pixels on mobile phone ads, so you think it's dust, try to wipe it off, and accidentally click on the advert.
 * One of the most popular celebrities in London, in 1860, was an oyster who could whistle.
+
+# A, 2018
+* American Airlines banned passengers from travelling with emotional support insects.
+* The man who bought the original Alcoholics Anonymous document waived his anonymity in order to help alcoholics.
+* This year, scientists invented a battery that never runs out.
+* Roger Federer lost the rights to his own initials.
+* The company that makes Skittles produced an advert this year that will only ever be seen by one person.
+* The government advised people being deported to Jamaica to put on a Jamaican accent.
+* Argentina's Football Association issued a manual to its players and officials that included a chapter on how to pick up women while they were in Russia.
+* Alexa got in trouble for laughing at her owners.
+* An all-you-can-eat restaurant had to shut after two weeks after customers ate all they could.
+* A snail racing competition was postponed because the snails were too sluggish
+* Every minute, the Antarctic losses enough ice to keep the UK in slushies for an entire year.
+* Researchers uncovered a supercolony of 1.5 million previously unknown penguins on the Danger Islands, after noticing streaks of penguin poo in Nasa satellite imagery of the islands.
+* China called itself a "near-Arctic state" despite the fact that its nearest border ends a thousand miles south of the Arctic.
+* Scientists at the University of Chicago have developed a prototype app designed for cannabis users so they can determine whether or not they are actually high.
+* Armenians had a snowball fight in temperatures of 25°C.
+* American soldiers gave away the location of secret military bases by going jogging.
+* The Chinese army has had to ban fat soldiers from promotion, after a fifth of would-be recruits failed the weight test.
+* The Belgian army announced plans to let recruits sleep at home during their training so they don't get homesick
+* The US has built itself a digital North Korea
+* Scientists exposed their AI machine to an online forum and it became a psychopath
+* Nissan invented an AI that trundles around and scans the ground looking for a flattish clear space large enough to make a football pitch. It then paints the markings on that area ready for a game.
+* Australian artist Mike Parr had himself buried alive in a steel box under an open road for 72 hours, to symbolise the burial of Aboriginal history.
+* Scientists concluded that birds escaped death by asteroid thanks to their inability to fly.
+* Nasa sent a man with a fear of heights to the International Space Station.
+* Numerous lawyers refused to represent the US President, for fear he'd damage their reputation.
