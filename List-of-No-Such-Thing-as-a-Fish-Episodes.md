@@ -2394,3 +2394,10 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Scientists concluded that birds escaped death by asteroid thanks to their inability to fly.
 * Nasa sent a man with a fear of heights to the International Space Station.
 * Numerous lawyers refused to represent the US President, for fear he'd damage their reputation.
+
+# 248
+* The world's oldest krill was nine years old and was called Alan.
+* FDR used to hold cocktail parties during the war, where the only rule was "don't mention the war".
+* The prop need in the classic British comedy film Carry On Dick is worth twenty million pounds.
+* Shops in the Philippines put their Christmas decorations up on the first of September. in total, they stay up for more than 35% of the year.
+* The composer Rossini was bald, but he didn't want to admit it, so he had ten wigs made of different lengths, which he changed every week, and then after ten weeks he'd announce he was booking a hair appointment, and go back to the first wig.
