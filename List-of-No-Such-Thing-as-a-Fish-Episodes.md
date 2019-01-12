@@ -2357,18 +2357,21 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * There was a British man who changed his name to Tim P-P-P-P-P-P-P-P-Price just so telemarketers would have trouble pronouncing it.
 
 # 246
+
 * There is a special language in Papua New Guinea that is only used when gathering nuts
 * The man who worked out who to stop soft cheese going mouldy came from a place called Molde
 * When Charles Darwin submitted On The Origin Of Species to his publisher, the publisher suggested he should rewrite it exclusively about pigeons.
 * King Louis XIII of France had a royal anagrammist.
 
 # 247
+
 * The most experienced sailor aboard Captain Cook's first voyage was a goat.
 * For 150 years, Shakespeare's play The Tragedy Of King Lear had a happy ending
 * Some advertisers have started putting single pixels on mobile phone ads, so you think it's dust, try to wipe it off, and accidentally click on the advert.
 * One of the most popular celebrities in London, in 1860, was an oyster who could whistle.
 
 # A, 2018
+
 * American Airlines banned passengers from travelling with emotional support insects.
 * The man who bought the original Alcoholics Anonymous document waived his anonymity in order to help alcoholics.
 * This year, scientists invented a battery that never runs out.
@@ -2396,8 +2399,28 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Numerous lawyers refused to represent the US President, for fear he'd damage their reputation.
 
 # 248
+
 * The world's oldest krill was nine years old and was called Alan.
 * FDR used to hold cocktail parties during the war, where the only rule was "don't mention the war".
 * The prop need in the classic British comedy film Carry On Dick is worth twenty million pounds.
 * Shops in the Philippines put their Christmas decorations up on the first of September. in total, they stay up for more than 35% of the year.
 * The composer Rossini was bald, but he didn't want to admit it, so he had ten wigs made of different lengths, which he changed every week, and then after ten weeks he'd announce he was booking a hair appointment, and go back to the first wig.
+
+# 249
+
+(Compilation without facts)
+
+# 250
+
+* In 1833, the pyramid at Giza was almost dismantled by the Pasha of Egypt so that he could use the stones to build a dam
+* The official means of military communication between the USA and China is fax.
+* Psychologist Hermann Rorschach thought his test wouldn't work on teenagers as they were same as psychopaths.
+* Robert Falcon Scott's dying wish was for his son to get into nature. Peter Scott went on the found the World Wildlife Fund and design its panda logo.
+* A traditional hangover cure in Mongolia is the Mongolian Mary, which consists of tomato juice with a pickled sheep's eyeball floating inside it.
+
+# 251
+
+* Cockroaches can carry nine hundred times their own bodyweight on their backs.
+* The first British travellers aboard the Orient Express were advised to bring a revolver and a teapot with them.
+* The largest known prime number has 24,862,048 digits. When written in binary, it has 82,589,933 digits, but they are all the number one.
+* To preserve their anonymity, Michelin restaurant reviewers are advised to not tell even their parents what they do for a living.
