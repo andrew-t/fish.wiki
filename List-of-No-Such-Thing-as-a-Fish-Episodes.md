@@ -2156,7 +2156,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 
 * Every competitor at the world's longest dog sled race brings about six hundred spare pairs of shoes with them. And they're for the dogs.
 * 3,000 feet up a mountain in France is a block of sandstone commemorating the exact spot where the author Victor Hugo's parents conceived him.
-* In the event of a zombie apocalypse, only hi one country will survive, and that country is North Korea.
+* In the event of a zombie apocalypse, only one country will survive, and that country is North Korea.
 * The 1930s actor George Arliss once booked himself into the left luggage office at Charing Cross as a parcel on order to escape people who wanted his autograph.
 * Adolf Hitler's brother, Alois, used to work at the Shelbourne Hotel, Dublin, where he was known as Paddy Hitler.
 
@@ -2382,7 +2382,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Alexa got in trouble for laughing at her owners.
 * An all-you-can-eat restaurant had to shut after two weeks after customers ate all they could.
 * A snail racing competition was postponed because the snails were too sluggish
-* Every minute, the Antarctic losses enough ice to keep the UK in slushies for an entire year.
+* Every minute, the Antarctic loses enough ice to keep the UK in slushies for an entire year.
 * Researchers uncovered a supercolony of 1.5 million previously unknown penguins on the Danger Islands, after noticing streaks of penguin poo in Nasa satellite imagery of the islands.
 * China called itself a "near-Arctic state" despite the fact that its nearest border ends a thousand miles south of the Arctic.
 * Scientists at the University of Chicago have developed a prototype app designed for cannabis users so they can determine whether or not they are actually high.
