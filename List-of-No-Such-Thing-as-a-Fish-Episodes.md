@@ -2437,3 +2437,8 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Robert Louis Stevenson died halfway through making a batch of mayonnaise
 * In the 1960s, NASA helped to fund a scientific project that aimed to teach dolphins to speak the English language so perfectly that they would be given a chair at the United Nations to speak on behalf of marine mammals.
 
+# 254
+* The rear-view mirror was invented so that racing drivers didn't have to have a person sitting next to them in the car explaining what was going on behind them.
+* A 2018 paper suggesting that people who have a surname which occurs towards the end of the alphabet are more likely to end up academically and professionally undistinguished was co-authored by Professor Jeffrey Zax.
+* Grocery bags used in Hollywood movies don't rustle.
+* Eating ginger can make you feel better about drinking out of a toilet.
