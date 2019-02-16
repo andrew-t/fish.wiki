@@ -2424,3 +2424,16 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The first British travellers aboard the Orient Express were advised to bring a revolver and a teapot with them.
 * The largest known prime number has 24,862,048 digits. When written in binary, it has 82,589,933 digits, but they are all the number one.
 * To preserve their anonymity, Michelin restaurant reviewers are advised to not tell even their parents what they do for a living.
+
+# 252
+* In Amsterdam, the roads are paved with used toilet paper
+* One frequent result of winning the lottery is going bankrupt. This also applies to people who just live near people who have won the lottery.
+* The tenth Correspondence Chess Olympiad, which is done entirely by post, took so long to complete that the winners of both gold and bronze represented countries that no longer existed.
+* When they're about to be born, baby sharks sometimes pop their heads out of their mother's cervix, before taking a look around, deciding against it, and retreating back into the womb.
+
+# 253
+* The emperor of the Incas only ever wore an outfit once, after which it was immediately burned.
+* About 70% of parents admit to having a favourite child
+* Robert Louis Stevenson died halfway through making a batch of mayonnaise
+* In the 1960s, NASA helped to fund a scientific project that aimed to teach dolphins to speak the English language so perfectly that they would be given a chair at the United Nations to speak on behalf of marine mammals.
+
