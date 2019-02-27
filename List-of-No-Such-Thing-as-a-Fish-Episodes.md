@@ -2442,3 +2442,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * A 2018 paper suggesting that people who have a surname which occurs towards the end of the alphabet are more likely to end up academically and professionally undistinguished was co-authored by Professor Jeffrey Zax.
 * Grocery bags used in Hollywood movies don't rustle.
 * Eating ginger can make you feel better about drinking out of a toilet.
+
+# 255
+* When Britain declared war in 1914 they accidentally did it in the wrong format and they had to swap the letters otherwise Britain would not technically be at war.
+* 
