@@ -2445,4 +2445,6 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 
 # 255
 * When Britain declared war in 1914 they accidentally did it in the wrong format and they had to swap the letters otherwise Britain would not technically be at war.
-* 
+* There is a bacterium that can freeze water just by touching it, and these bacteria are used to make artificial snow in ski resorts.
+* Women who are applying to be Qing dynasty concubines had to spend a night with the Emperor's mother first, so that she could check they didn't snore.
+* Some meteors skim off the Earth as if they were a stone skimming across the waters.
