@@ -2448,3 +2448,16 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * There is a bacterium that can freeze water just by touching it, and these bacteria are used to make artificial snow in ski resorts.
 * Women who are applying to be Qing dynasty concubines had to spend a night with the Emperor's mother first, so that she could check they didn't snore.
 * Some meteors skim off the Earth as if they were a stone skimming across the waters.
+
+
+# 256
+* Harvard Business School recommends companies locate their headquarters in rainier places because it makes employees more productive.
+* When they are mating, male cuttlefish can flirt with one side of their body, and simultaneously pretend to be a female with the other side of their body.
+* William of Orange's favourite drink was cock ale.
+* After five months of forensically analysing the indents made by a pen on paper, Dorset police managed to recover 26 pages of lost words by a blind novelist who hadn't realised that her pen had run out of ink.
+
+# 257
+* In the nineteenth century, champion ploughers were traded like Premier League footballers.
+* The American Center for Disease Control has warned against kissing hedgehogs.
+* Scientists have finally worked out what time it is on Saturn.
+* The first ever blood transfusion to be scientifically recorded used a goose quill to connect an artery in the neck of one dog to the jugular vein in the neck of another.
