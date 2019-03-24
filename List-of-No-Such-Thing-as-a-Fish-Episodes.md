@@ -2461,3 +2461,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The American Center for Disease Control has warned against kissing hedgehogs.
 * Scientists have finally worked out what time it is on Saturn.
 * The first ever blood transfusion to be scientifically recorded used a goose quill to connect an artery in the neck of one dog to the jugular vein in the neck of another.
+
+# 258
+* Animal metabolism was first proven by Antoine Lavoisier in an experiment where he put a guinea pig in a freezer.
+* Britain has a special team of leak detectives, who listen to the sound of water using a special stick.
+* Japan's cybersecurity minister has never used a computer.
+* A Mumbai businessman is trying to sue his parents for giving birth to him, and his mother responded by saying if she'd met him before he was born, she definitely wouldn't have done it.
