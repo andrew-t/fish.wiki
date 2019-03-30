@@ -2467,3 +2467,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Britain has a special team of leak detectives, who listen to the sound of water using a special stick.
 * Japan's cybersecurity minister has never used a computer.
 * A Mumbai businessman is trying to sue his parents for giving birth to him, and his mother responded by saying if she'd met him before he was born, she definitely wouldn't have done it.
+
+# 259
+* There is only one person in the world who can predict the future using asparagus. For 2019 she has predicted extreme temperatures, a recession in the US and an all-time high in asparagus sales.
+* The composer Haydn's wife cared so little about her husband's work that she used to tear up his scores to use as hair curlers and pastry underlays.
+* To stop people stealing American roadsigns with the number 69 on them, Washington State has replaced many of them with signs that now read 68.9.
+* Flies like to date the same sort of flies as their fly friends.
