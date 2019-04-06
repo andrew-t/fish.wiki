@@ -2473,3 +2473,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The composer Haydn's wife cared so little about her husband's work that she used to tear up his scores to use as hair curlers and pastry underlays.
 * To stop people stealing American roadsigns with the number 69 on them, Washington State has replaced many of them with signs that now read 68.9.
 * Flies like to date the same sort of flies as their fly friends.
+
+# 260
+* Fifteen years after it was invented, the US government banned sliced bread.
+* A common problem for ice hockey players is that the have such muscley bums that they can't find jeans that fit.
+* When it was playing on broadway, Bill Murray went to see the musical Groundhog Day, then, the next day, he went again.
+* There is only one confirmed male Yangtze giant soft-shelled turtle left in the world, and his penis is broken.
