@@ -2479,3 +2479,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * A common problem for ice hockey players is that the have such muscley bums that they can't find jeans that fit.
 * When it was playing on broadway, Bill Murray went to see the musical Groundhog Day, then, the next day, he went again.
 * There is only one confirmed male Yangtze giant soft-shelled turtle left in the world, and his penis is broken.
+
+# 261
+* There is a man in Nepal who can lick his own forehead.
+* In 1903, you could buy a gramophone record made of chocolate which you could play a song on, and then eat the disc.
+* In the early 1700s, the most popular British guide to the history, language and culture of Taiwan was written by man who didn't speak the language, had never been there, and new nothing about it.
+* Ahead of breeding season, Iceland publishes an illustrated catalogue of the country's most eligible sheep.
