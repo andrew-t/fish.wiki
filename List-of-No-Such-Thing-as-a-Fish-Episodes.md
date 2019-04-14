@@ -2485,3 +2485,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In 1903, you could buy a gramophone record made of chocolate which you could play a song on, and then eat the disc.
 * In the early 1700s, the most popular British guide to the history, language and culture of Taiwan was written by man who didn't speak the language, had never been there, and new nothing about it.
 * Ahead of breeding season, Iceland publishes an illustrated catalogue of the country's most eligible sheep.
+
+# 262
+* In the 18th century, London plays written by David Garrick and starring David Garrick would often be shown in theatres owned By David Garrick. They would been be reviewed by David Garrick, in newspapers owned by David Garrick.
+* The basic source for Sigmund Freud's work on paranoid schizophrenia was the memoirs of a man who made unbelievable and ludicrous claims. That man's name was Dan Schreber.
+* Swordfish can speed up and slow down time with their minds.
+* In 1986, Waddingtons invented a board game which was all about trading cattle semen.
