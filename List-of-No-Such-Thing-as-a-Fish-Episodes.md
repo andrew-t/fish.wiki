@@ -2491,3 +2491,10 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The basic source for Sigmund Freud's work on paranoid schizophrenia was the memoirs of a man who made unbelievable and ludicrous claims. That man's name was Dan Schreber.
 * Swordfish can speed up and slow down time with their minds.
 * In 1986, Waddingtons invented a board game which was all about trading cattle semen.
+
+# 263
+* Adult scooters were invented by a Swiss banker, who was hungry for a sausage.
+* Goats have been engineered to produce spider silk, because when farmers tried to get the spiders to do it themselves, they just kept eating each other.
+* When King George VI visited Washington, an an American chemist provided the royals with special "London water" so they could have exactly the same tea as they had in Britain.
+* Many millipede researchers are annoyed that more than 70 years after World War II, the animals are still associated with the Nazis.
+
