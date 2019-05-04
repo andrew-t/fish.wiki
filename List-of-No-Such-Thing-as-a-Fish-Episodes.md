@@ -2498,3 +2498,23 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * When King George VI visited Washington, an an American chemist provided the royals with special "London water" so they could have exactly the same tea as they had in Britain.
 * Many millipede researchers are annoyed that more than 70 years after World War II, the animals are still associated with the Nazis.
 
+#264
+
+* The 95 year old billionaire who controls Viacom and CBS now communicates via an iPad preloaded with audio clips. His choices include "yes", "no", and "fuck you".
+* Before scarecrows were straw dummies, they were living children.
+* The first ever leisure caravan had a man on a tricycle going ahead of it to check that the roads were good enough.
+* The gravity on Mars's smallest moon is so weak that if you built a ramp on it, you could ride your bike into space.
+
+#265
+
+* After the author George Eliot died, her family spent fifty years publicly denying that she had a massive right hand.
+* Stone grandfather clocks used to use ox testicle for their pulleys.
+* The first motel was meant to be called a "motor-hotel", but the sign was too small to fit all the letters on.
+* A man found guilty of deer poaching has been sentenced to a year in prison and been ordered to watch Bambi once a month during that year.
+
+# 266
+* The oldest football cup competition in Spain is the Copa del Rey. Each year, the winner gets their name engraved in the trophy, in Comic Sans.
+* The American product "Chock full o'Nuts" contains no nuts.
+* The scientist Robert Hooke recorded in his diary every time he had an orgasm.
+* Warty comb jellies grow a brand new anus every time they need to defecate.
+
