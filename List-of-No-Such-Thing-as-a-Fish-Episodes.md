@@ -2519,3 +2519,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The scientist Robert Hooke recorded in his diary every time he had an orgasm.
 * Warty comb jellies grow a brand new anus every time they need to defecate.
 
+# 267
+
+* Some of the plants at the Poison Gardens at Alnwick Castle are so deadly they are kept in cages.
+* The man who got nominated for an Oscar for editing No Country For Old Men doesn't exist.
+* Houses in ancient Turkey had no doors or windows. You got in by climbing a ladder up to the roof and dropping through a trapdoor.
+* The Red Triangle Slug can escape from frogs by supergluing them to trees.
