@@ -2525,3 +2525,10 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The man who got nominated for an Oscar for editing No Country For Old Men doesn't exist.
 * Houses in ancient Turkey had no doors or windows. You got in by climbing a ladder up to the roof and dropping through a trapdoor.
 * The Red Triangle Slug can escape from frogs by supergluing them to trees.
+
+# 268
+
+* If you were flying from England to Dublin, the air traffic control waypoint that you pass that tells you you're going the right way is called GINIS.
+* The first ever bone transplant used a dog's bones to repair a man's head. The patient was immediately excommunicated by the church for no longer being fully human.
+* There is a world record for pulling a train with model trains.
+* In the nineteenth century, if the owner of an estate died, it was traditional for the estate's beekeeper to inform all of the bees of the death, and then allow them to mourn by covering the hives in black veils.
