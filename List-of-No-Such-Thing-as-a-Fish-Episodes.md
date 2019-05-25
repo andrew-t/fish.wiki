@@ -2539,3 +2539,10 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Pound for pound, a 33g finch can bite you 320 times harder than a T-Rex could.
 * The most polluted city in the world is Kanpur. It is nicknamed "the Manchester of the East".
 * Dogs over 35cm tall are banned from Beijing. 
+
+# 270
+
+* For the last four years, there has been an annual academic conference dedicated to The Archers.
+* A company in New York has invented coffee cups that grow on trees.
+* The Mona Lisa effect is where a painting is looking directly at you. However, it has just been discovered that the Mona Lisa effect does not apply to the Mona Lisa.
+* In ancient Rome, there was a job which was to deal with infected ear lobes.
