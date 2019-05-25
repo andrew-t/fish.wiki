@@ -2532,3 +2532,10 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The first ever bone transplant used a dog's bones to repair a man's head. The patient was immediately excommunicated by the church for no longer being fully human.
 * There is a world record for pulling a train with model trains.
 * In the nineteenth century, if the owner of an estate died, it was traditional for the estate's beekeeper to inform all of the bees of the death, and then allow them to mourn by covering the hives in black veils.
+
+# 269
+
+* In seventeenth century Europe, people used to sing each other the news.
+* Pound for pound, a 33g finch can bite you 320 times harder than a T-Rex could.
+* The most polluted city in the world is Kanpur. It is nicknamed "the Manchester of the East".
+* Dogs over 35cm tall are banned from Beijing. 
