@@ -2546,3 +2546,31 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * A company in New York has invented coffee cups that grow on trees.
 * The Mona Lisa effect is where a painting is looking directly at you. However, it has just been discovered that the Mona Lisa effect does not apply to the Mona Lisa.
 * In ancient Rome, there was a job which was to deal with infected ear lobes.
+
+# 271
+
+* Hitchbot was a robot invented to see how far human kindness would take a mechanical hitchhiker. In 2015, he was left on the side of the road in Boston and was found dismembered in a ditch seventeen days later.
+* A Hungarian entrepreneur has been fined for not building an underwater treadmill for dogs.
+* The late actress Elizabeth Taylor, who was notorious for always being late, arranged to arrive at her own funeral fifteen minutes late.
+* Mexico has a national championship of double entendres.
+
+# 272
+
+* In 18th Century Scotland, people believed that herring would punish people for adultery by leaving the area where the adultery had occurred.
+* The most fashionable person of the 16th Century was an accountant from Germany.
+* The North Pole is moving so fast that we can't keep up.
+* The British vegetarian movement was started two hundred years ago by a man called Reverend Cowherd.
+
+# 273
+
+* As a child, the naturalist Frank Buckland learned to differentiate different kinds of animal urine by taste alone.
+* In the 1980s, Romania lifted up and relocated dozens of buildings, often worth their residents will inside them.
+* When at home, Freddie Mercury slept in a queen size bed.
+* According to people who make their livings walking on fire and walking on broken glass, neither it's as painful as walking on Lego.
+
+ # 274
+
+* Babies who live in London are more rude than babies from the West Midlands
+* In 17th Century Japan, the super-rich would protect their homes from burglars by installing musical floorboards.
+* According to its ingredients list, Pepperami contains 108% pork.
+* Baby songbirds have in-built nappies.
