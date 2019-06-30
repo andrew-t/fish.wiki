@@ -2581,3 +2581,4 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * There are monks in India who avoid going out in the rain in case they splash through puddles and upset the microbes in them.
 * During the Second World War, while American pilots were flying over enemy territory, not only were they shooting at that enemy, but they were also often making ice cream at the same time.
 * In 1997, a town in Saskatchewan held a referendum on whether the end of a toilet paper should hang under or over the roll.
+* In the 1948 US presidential election, the Democrats commissioned a papier mache donkey which was designed to have smoke belching from its nostrils to make it look impressive and intimidating. Unfortunately, all the smoke came out of its back end instead.
