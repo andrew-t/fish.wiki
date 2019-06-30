@@ -2580,4 +2580,4 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Hippos sometimes poo into rivers so much that all the fish downstream die.
 * There are monks in India who avoid going out in the rain in case they splash through puddles and upset the microbes in them.
 * During the Second World War, while American pilots were flying over enemy territory, not only were they shooting at that enemy, but they were also often making ice cream at the same time.
-* In 1997, a town in Saskachwan held a referendum on whether the end of a toilet paper should hang under or over the roll.
+* In 1997, a town in Saskatchewan held a referendum on whether the end of a toilet paper should hang under or over the roll.
