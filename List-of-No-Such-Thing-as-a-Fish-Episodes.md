@@ -2582,3 +2582,18 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * During the Second World War, while American pilots were flying over enemy territory, not only were they shooting at that enemy, but they were also often making ice cream at the same time.
 * In 1997, a town in Saskatchewan held a referendum on whether the end of a toilet paper should hang under or over the roll.
 * In the 1948 US presidential election, the Democrats commissioned a papier mache donkey which was designed to have smoke belching from its nostrils to make it look impressive and intimidating. Unfortunately, all the smoke came out of its back end instead.
+
+
+# 276
+
+* Sweden's public art body has just commissioned an artwork which will hire someone to do nothing at Gothenburg's Korsvägen train station for the next 120 years.
+* Ninjas' sword sheaths had removable tips, so that if they ever had to hide under water, they could use them like a snorkel to breathe.
+* One month before the French Spiderman successfully climbed the second tallest building in the world, he was hospitalised after falling from a seven foot tall traffic light.
+* In the early Eurovision Song Contests, songs could not be performed in public before the event. One Danish song was banned after the composer whistled it in a TV broadcaster's canteen.
+
+# 277
+
+* Sweden has more than four thousand cyborgs.
+* Queen Elizabeth I's ladies in waiting would try on her underwear every morning to make sure it hadn't been poisoned.
+* The world champion polo player builds swimming pools for his horses whenever they get injured.
+* To prevent spoilers getting out, some Game of Thrones scripts were built to self-detonate.
