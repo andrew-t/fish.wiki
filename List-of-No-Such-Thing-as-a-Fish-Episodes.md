@@ -2597,3 +2597,12 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Queen Elizabeth I's ladies in waiting would try on her underwear every morning to make sure it hadn't been poisoned.
 * The world champion polo player builds swimming pools for his horses whenever they get injured.
 * To prevent spoilers getting out, some Game of Thrones scripts were built to self-detonate.
+
+# 278
+
+* Adolf Hitler had size 13 feet.
+* The oldest human out of Europe has been found in Greece. It was found in a museum.
+* In the indigenous Mexican language of Chalcatongo Mixtec, it is impossible to ask anyone a question.
+* King George III once went to a safety demonstration which involved putting the king in a house and setting it on fire
+* Female hyenas say "hello" by licking each other's clitorises. 
+
