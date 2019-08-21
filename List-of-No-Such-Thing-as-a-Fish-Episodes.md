@@ -2606,3 +2606,30 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * King George III once went to a safety demonstration which involved putting the king in a house and setting it on fire
 * Female hyenas say "hello" by licking each other's clitorises. 
 
+# 279
+
+* Pigeons make better coastguards than people.
+* Concrete is stronger if you make it with carrots.
+* Head louse clinics always see an uptick in business when a new Pixar movie comes out.
+* In 1926, Poland sent the US a birthday card that was signed by a sixth of its population.
+
+# 280
+
+* There was once an Olympic sport where you had to dive into a pool and then glide along for a minute. It was scrapped because the main factor was how heavy you were. 
+* At Polar Park in Norway, you're told not to wear wool clothes, in case the wolves confuse you with a sheep.
+* This year, doctors in Vietnam saved a man's life by pumping fifteen cans of beer into his body.
+* If you put a bunch of millipedes in a nightclub, all their genitals will glow in different colours.
+
+# 281
+
+* There was a Disneyland in England 569 years before there was one in America.
+* Every year in Japan, there is an annual anti-Valentine march held by a group known as the Revolutionary Alliance of Unpopular Men.
+* During World War II, the guns of the ship The HMS Queen Elizabeth were cleaned by wrapping a priest in a large cloth and pulling him through the barrels like a human pipe cleaner.
+• Between 1910 and 1912, the Washington Post frequently tried to interview the president's pet cow.
+
+# 282
+
+* When eleven-time grand-slam tennis champion Bjorn Borg came out of retirement, he returned using a wooden racquet and was coached by a 79 year old karate expert from Wales. Three years later he retired again, having failed to win a single match.
+* Shrews cope with winter by shrinking their own brains.
+* According to US intellectual property law, you are not allowed to hold any copyrights if you are the Holy Spirit. 
+* In the 18th century, you could hire a professional canary trainer to expand your canary's singing repertoire.
