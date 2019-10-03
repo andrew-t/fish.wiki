@@ -2633,3 +2633,18 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Shrews cope with winter by shrinking their own brains.
 * According to US intellectual property law, you are not allowed to hold any copyrights if you are the Holy Spirit. 
 * In the 18th century, you could hire a professional canary trainer to expand your canary's singing repertoire.
+
+# 283
+
+* Jobs that have recently been added to the US census include dough scaler, automotive window tinter, and blimp pilot.
+* Heavy metal musician Tony Iomme began playing heavy metal guitar with two metal fingers because he lost his real ones while working at a metal factory.
+* In nineteenth century Romania, there were people who sold shadows, and they would sell your shadow without your permission.
+* Stone aphids fix their homes by exploding themselves and plastering their own bodies over the holes in the walls. 
+
+# 284
+
+* North American porcupines sometimes fall out of trees and impale themselves in their own spikes.
+* Scientists are developing a t-shirt which tells you when you smell.
+* The best astrophysicist in the world just failed to save a New York from a fake asteroid.
+* Until the 1840s, there was no maximum size for a rugby team, so matches were sometimes played with up to 300 players on the pitch at the same time.
+
