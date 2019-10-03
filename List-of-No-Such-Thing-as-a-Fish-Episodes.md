@@ -2147,7 +2147,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 
 # 214
 
-* Blue whales are born backwards, tail first, so they don't down during birth.
+* Blue whales are born backwards, tail first, so they don't drown during birth.
 * During the Qing dynasty in China, when the weather got hot in the summer, people would swap their pillows for ceramic ones.
 * Oscar Wilde ate his books as he read them.
 * The New York Police have a casting director for their line-ups.
