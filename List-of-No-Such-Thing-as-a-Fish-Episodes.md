@@ -2648,3 +2648,31 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The best astrophysicist in the world just failed to save a New York from a fake asteroid.
 * Until the 1840s, there was no maximum size for a rugby team, so matches were sometimes played with up to 300 players on the pitch at the same time.
 
+# 285
+
+* Major league baseball has an official mud.
+* In Brazil, women throw c-section parties where guests are served champagne and canopes while watching the host have a cesarian section through a viewing window.
+* When Samuel Johnson visited Paris, he worried that his French wasn't good enough, so he spent the whole time speaking in Latin.
+* YouTube was created because one of its founders couldn't find an online video of Janet Jackson's breast being exposed at the Superbowl half time show.
+
+# 286
+
+* The first ever ball pit was inspired by a jar of pickled onions.
+* Bananas are considered such bad luck on fishing boats that many captains ban anyone on board from wearing banana boat sunscreen or clothes made by the company Fruit Of The Loom because their logo used to feature a banana.
+* Tim Berners-Lee originally wanted to call the world wide Web "the information mine" — TIM for short.
+* The first known use of the word "bellend" to refer to a person was for the entire 1992 West Bromwich Albion football team.
+
+# 287
+
+• Pope Leo X had a pet elephant who was killed when doctors gave it a gold enema.
+• Johnny Cash, who released the song I Walk The Line, has a lesser-known musician brother called Tommy Cash, who released a song called I Didn't Walk The Line.
+• De Beers use a giant vacuum cleaner to get diamonds from the bottom of the sea.
+• If you want to buy a phone app in North Korea, you have to go to a physical app store.
+
+# 288
+
+• Elephants can tell how much of something is in a closed bucket by smell alone.
+• Thomas Jefferson cut his Bible into puces and glued it back together in the order he thought it should be written.
+• In 19th century America, caviar was a free bar snack.
+• Wrestling star Andre the Giant was so massive that once when he drunkenly passed out in a hotel lobby, staff couldn't move him and had to cordon him off with velvet ropes until he work up.
+
