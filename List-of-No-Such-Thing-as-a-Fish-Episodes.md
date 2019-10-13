@@ -2664,15 +2664,15 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 
 # 287
 
-• Pope Leo X had a pet elephant who was killed when doctors gave it a gold enema.
-• Johnny Cash, who released the song I Walk The Line, has a lesser-known musician brother called Tommy Cash, who released a song called I Didn't Walk The Line.
-• De Beers use a giant vacuum cleaner to get diamonds from the bottom of the sea.
-• If you want to buy a phone app in North Korea, you have to go to a physical app store.
+* Pope Leo X had a pet elephant who was killed when doctors gave it a gold enema.
+* Johnny Cash, who released the song I Walk The Line, has a lesser-known musician brother called Tommy Cash, who released a song called I Didn't Walk The Line.
+* De Beers use a giant vacuum cleaner to get diamonds from the bottom of the sea.
+* If you want to buy a phone app in North Korea, you have to go to a physical app store.
 
 # 288
 
-• Elephants can tell how much of something is in a closed bucket by smell alone.
-• Thomas Jefferson cut his Bible into puces and glued it back together in the order he thought it should be written.
-• In 19th century America, caviar was a free bar snack.
-• Wrestling star Andre the Giant was so massive that once when he drunkenly passed out in a hotel lobby, staff couldn't move him and had to cordon him off with velvet ropes until he work up.
+* Elephants can tell how much of something is in a closed bucket by smell alone.
+* Thomas Jefferson cut his Bible into puces and glued it back together in the order he thought it should be written.
+* In 19th century America, caviar was a free bar snack.
+* Wrestling star Andre the Giant was so massive that once when he drunkenly passed out in a hotel lobby, staff couldn't move him and had to cordon him off with velvet ropes until he work up.
 
