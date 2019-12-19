@@ -2676,3 +2676,56 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In 19th century America, caviar was a free bar snack.
 * Wrestling star Andre the Giant was so massive that once when he drunkenly passed out in a hotel lobby, staff couldn't move him and had to cordon him off with velvet ropes until he work up.
 
+# 289
+
+* Using too much red lipstick can make your urine turn red.
+* Some maggots can jump forty times their own length, but only in August.
+* Humans may have developed motion sickness to stop us falling out of trees.
+* To honour the US Supreme Court judge Antonin Scalia, Virginia's George Mason University school of law renamed itself Antonin Scalia School of Law, then immediately renamed itself again after it was pointed out that the acronym would be ASSOL.
+
+# 290 
+
+* In Japan, you can buy left-handed chopsticks. 
+* The fax machine is older than the telephone.
+* A boatload of researchers are about to deliberately get themselves stuck in the Arctic ice for a year. 
+* Leo Tolstoy, one of the greatest writers of history, frequently wore two hats in case his head got cold.
+
+# 291 
+
+* The US town of Hell froze over. 
+* Scientists made an obstacle course for sperm. 
+* The British government issued a death sentence for a single bee. 
+* One of the women about to take part in the first all-female spacewalk has spent the last eight years hand-rearing a flock of geese.
+* The Netherlands has a restaurant where if you move tables there is a chance you'll end up in Belgium. 
+* In order to stop drought, an Indian village married two frogs. Two months later, they had to be divorced because it would not stop raining. 
+* Echidnas have glittery poo. 
+* Sainsburys sells triple cooked chips, which you then have to cook. 
+
+# 292
+
+* Greta Thunberg's middle name is Tintin.
+* You can now be pulled over for drink driving by your own car.
+* In a country of 1.3 billion people, a polling station was set up in the middle of the jungle for one single man. 
+* A Canadian man who threw his speeding ticket out of his car window was then given a ticket for littering.
+
+# 293 
+
+* The Moulin Rouge had a can-can dancer who would distract patrons by kicking off their hats before promptly downing their drinks.
+* In 1959 as a publicity stunt, a three ton block of ice was driven from the Arctic circle to the equator.
+* Prehistoric babies drank from animal-shaped sippy cups. 
+* The reason Movies include that "all persons fictitious" disclaimer at the front is because one of Rasputin's assassins successfully sued MGM for not accurately depicting the events of Rasputin's murder.
+
+# 294 
+
+* The US Navy's doomsday aircraft, which was designed to survive a nuclear attack, was recently taken out by a single bird.
+* When nylon stockings became rationed during World War II, department stores set up leg make up bars, where women could have stockings drawn into their legs instead.
+* More than 80% of Japan's temples have suffered from raccoon damage.
+* The economist John Maynard Keynes once brought a priceless Cezanne painting, and then hid it in a hedge.
+
+# 295 
+
+* In Boston, if you start singing or playing the national anthem, you have to then go on with it all the way to the end, on pain of a hundred dollar fine.
+* The first criminal in Boston to be sent to the stocks was the man who'd actually built the stocks, and he was found guilty of overcharging for those stocks. 
+* Five of the main types of French baguette are called flûte, ficelle, viennoise, sarmentine, and bastard.
+* Whitney Houston's record label once sent a cease and desist letter to Saddam Hussein asking him to please stop using the song I Will Always Love You as part of his political campaign.
+* In 1898, a Boston magazine described the game of croquet as "a source of slumbering depravity, a veritable Frankenstein's monster of recreation".
