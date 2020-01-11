@@ -2729,3 +2729,42 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Five of the main types of French baguette are called flûte, ficelle, viennoise, sarmentine, and bastard.
 * Whitney Houston's record label once sent a cease and desist letter to Saddam Hussein asking him to please stop using the song I Will Always Love You as part of his political campaign.
 * In 1898, a Boston magazine described the game of croquet as "a source of slumbering depravity, a veritable Frankenstein's monster of recreation".
+
+# 296 
+
+* The star of the film Candyman, where a character has bees coming out of his mouth, negotiated a one thousand dollar bonus for every time he got stung. He ended up with twenty three thousand dollars.
+* As well as using crash test dummies, Volvo tests its cars with a crash test moose.
+* Americans used to make their slippers radioactive so they could find them in the dark.
+* The man who introduced chewing gum to the world had already been president of Mexico eleven times. 
+
+# 297 
+
+* Carl Sagan spent two years suing Apple Computers for calling him a butt-head.
+* In 1995, astronaut Bill Gregory ate 48 meals in a row which included shrimp cocktail.
+* The loudest male birds on Earth use their voices to yell at females who are sat right next to them. 
+* In the 1490s, the Italians called syphilis "the French disease", the French called it "the Italian disease", the Russians called it "the Polish disease", the Polish called it "the Turkish disease", the Turkish called it "the Christian disease", and the Tahitians called it "the British disease". Actually, they all should have been calling it the American disease. 
+
+# 298 
+
+* A deer poacher in Missouri was made to watch Bambi for every single month of his prison sentence. 
+* Police were called to a potential murder scene when neighbours heard a man repeatedly screaming "why won't you die?" and a child crying in the background. It turned out that the man suffered from extreme arachnophobia and his comments were directed at a spider. 
+* There was a man who went to Phil Collins's "Not Yet Dead" tour who died during the show, and then came back to life. 
+* A girl ordered a size sixteen bikini top and got two size eights instead.
+* When racehorses travel by aeroplane, they're allowed to bring an emotional support goat for no extra cost. 
+* The French can't decide how to say the word "pencil" in their own language. 
+* There is a gravity measuring device in Maryland so sensitive that it can tell whether or not the scientists working on it have had lunch.
+* The pirate who mentored Blackbeard once attacked a ship purely to steal all of the hats of everyone on board because his crew had drunkenly thrown all of their own hats overboard the night before.
+
+# 299 
+
+* One of the main reasons people failed to get into the US army in the first world war was because the military required recruits to have a minimum of six teeth.
+* The Ronald Reagan Presidential Library has been protected from wildfires by a herd of goats that includes Vincent van Goat, Selina Goatmez, and Goatzart. 
+* The Apollo 12 moon landing footage was faked.
+* Australian poppy fields have crop circles. They are caused by wallabies getting high and jumping around in circles.
+
+# 300
+
+* The last TV show that the award winning eminent physicist Heinz Oberhummer made before he passed away was called The Universe Is A Shithole.
+* Early laser eye surgery was performed in a trailer next to a trash compactor that, whenever it was switched on, would vibrate the trailer as the doctors were trying to operate.
+* Some Inuits, if they got extremely hungry, would have been able to eat their own sleds. 
+* Some bottled water in Vienna costs €9000 per litre.
