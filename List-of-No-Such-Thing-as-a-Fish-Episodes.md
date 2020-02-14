@@ -2768,3 +2768,51 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Early laser eye surgery was performed in a trailer next to a trash compactor that, whenever it was switched on, would vibrate the trailer as the doctors were trying to operate.
 * Some Inuits, if they got extremely hungry, would have been able to eat their own sleds. 
 * Some bottled water in Vienna costs €9000 per litre.
+
+# 301
+
+* In 1958, the Queen's speech was lost on the day of delivery, and then found by a nearby poodle.
+* As well as being the birthplace of Jesus, Bethlehem is also where we found the oldest known depiction of people having sex.
+* The most likely time in the year to have a heart attack is during a family Christmas gathering.
+* Mariah Carey has three Christmas trees, one of which is decorated with picture of herself.
+
+# Audiobook Preview
+
+* Three new lawnmower records were set this year.
+* The winner of the first ever heavy metal knitting championship was crowned.
+* Two tourists planning to visit the Norwegian village of Å ended up 1310km away, in Aa.
+* A 71 year old Frenchman crossed the Atlantic in a barrel, without a paddle or an engine or any sails.
+* Amazon bribed the Amazon with five million dollars' worth of a Kindles.
+* On July 20th, the world celebrated the 50th anniversary of the Apollo 11 mission, which landed the first humans in the moon, but few remember the crew of Apollo 12, Pete Conrad, Alan Bean and Richard Gordon, who arrived there just under four months later.
+* The population of Lake Elsinore tripled thanks to the popularity of its poppies.
+* A shark which had just eaten a shark was caught by a man called The Shark.
+* Gillette had to recall 90,000 Venus razors because thanks to a manufacturing error, they posed a cutting hazard.
+* A Disney café was closed because someone spotted a mouse.
+* Five guys were arrested at Five Guys.
+* There was a lunar eclipse in the UK on the anniversary of the moon landing.
+* The Spirit of Britain abandoned the UK and fled to the continent.
+* A rapper who wrote songs about credit card fraud was actually charged with credit card fraud.
+* The owners of the world's largest replica of Noah's Ark sued for rain damage.
+* If Bruce Willis managed to view up an Earth-threatening asteroid, it would simply reform and hit the earth anyway.
+* A pre-election poll revealed Australia's most trusted politician is the Prime Minister of New Zealand.
+* Avengers assembled against their biggest enemy: spoilers.
+
+# 302
+
+(Best-of compilation with no headline facts)
+
+# 303
+
+* In 1996, a windsurfer successfully broke into Alcatraz prison while it was hosting the movie premier of The Rock, a film about people trying to break into Alcatraz.
+* Horatio Nelson had a brother whose name was Suckling Nelson.
+* In the 11th century, hundreds of people in the UK paid their rent in eels.
+* According to Polynesian mythology, Maui who is the god in the Disney film Moana, died by climbing into a goddess's vagina and being crushed to death by the obsidian teeth in there.
+
+# 304
+
+* In Britain alone, unnecessary emails create nearly 24 thousand tonnes of carbon every year.
+* Hot dogs are called hot dogs because people used to think they contained dog.
+* The oldest recording we have of a poet reading his own poem is of Robert Browning, who forgets the words to the poem halfway through and ends the recording with an apology.
+* In 1948 in Idaho, leftover World War II parachutes were used to drop beavers out of aeroplanes.
+
+
