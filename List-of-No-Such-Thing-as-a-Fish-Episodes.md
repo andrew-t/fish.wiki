@@ -2214,7 +2214,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 
 # 224
 * During prohibition in America, the cops responsible for busting speakeasies did so dressed as gravediggers, farmers, statues, opera-goers, cowboys, judges, bums and old Italian matrons.
-* Spider wrestling was banged in the Philippines because children found it more entertaining than going to lessons.
+* Spider wrestling was banned in the Philippines because children found it more entertaining than going to lessons.
 * There are more people pretending to be Vikings in the game "Vikings: War Of Clans" than there were ever Vikings on Earth.
 * Ozzy Osbourne's 1992 tour was called "No More Tours". His 2018 tour is called "No More Tours 2".
 
