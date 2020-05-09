@@ -2815,4 +2815,37 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The oldest recording we have of a poet reading his own poem is of Robert Browning, who forgets the words to the poem halfway through and ends the recording with an apology.
 * In 1948 in Idaho, leftover World War II parachutes were used to drop beavers out of aeroplanes.
 
+# 305
 
+* Thomas Edison was once almost killed by flying badger.
+* There are only two groups of animals on earth that live entirely on seaweed, and they are a type of iguana and a type of sheep.
+* In 2017, Chinal launched the world's first lectric cargo ship. The ship is now being used exclusively to carry coal to power stations.
+* The first ever instrument made for food quality control was built to test the consistency of jelly.
+
+# 306
+
+* When the Greek government put a tax on swimming pools in 2008, only 324 Athenians admitted to having one. A search by Google Earth, however, revealed the actual number: 16,974.
+* Some pterosaurs had heads that were more than four times the length of their bodies.
+* The world's first casino had a rule that you could only gamble if you were wearing a tricorn hat.
+* To promote his new product, the inventor of vaseline would demonstrate his invention by doing his hands in acid and then helping the burn wounds with the balm.
+
+# 307
+
+* After being stuck at an opera that went on twice as long as the scheduled running time, Emperor Joseph II of Austria banned encores.
+* Humans have transported European earthworms to every continent on the planet except Antarctica, in a process some worm experts are calling "global worming".
+* The most popular street in America is Second Street, the second most popular street is Third Street, and the third most popular street is First Street.
+* The game of Scrabble is partly thanks to Edgar Allen Poe.
+
+# 308
+
+* Even the dust at GCHQ is classified.
+* People drive more carefully if they have a pavlova in the car than their own child.
+* Ringo Starr's grandmother performed exorcisms on him to cure him from being left handed
+* Baby albatrosses can take up to six days to peck their way out of their eggs.
+
+# 309
+
+* There is a sixteenth century exercise manual which recommends execises including running, tennis and loud reading.
+* Scientists in Georgia just blew a 6m-wide soap bubble.
+* Before she became famous, Marilyn Munroe was named The Artichoke Queen of Castroville, California, Miss Cheesecake by Stars and Stripes magazine, and Queen of the Radio Plane Company where she worked assembling military drones during World War II.
+* There is a salamander in Bosnia who hasn't moved from the same spot since 2010.
