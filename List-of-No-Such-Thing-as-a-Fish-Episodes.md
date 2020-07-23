@@ -2176,7 +2176,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Astronauts have to re-learn to play the guitar on the space station, because they overshoot the frets due to their weightless arms.
 
 # 218
-* In an attempt to work out who the murderer in Charles Dickens's last, unfinished novel was, the main character was put on trial?
+* In an attempt to work out who the murderer in Charles Dickens's last, unfinished novel was, the main character was put on trial.
 * In the past ten years, the number of registered pinball players worldwide has gone from 500 to over 10,000.
 * The Victorians had better reaction times than we do today.
 * The first people to live on the moon might be cavemen.
