@@ -2849,3 +2849,17 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Scientists in Georgia just blew a 6m-wide soap bubble.
 * Before she became famous, Marilyn Munroe was named The Artichoke Queen of Castroville, California, Miss Cheesecake by Stars and Stripes magazine, and Queen of the Radio Plane Company where she worked assembling military drones during World War II.
 * There is a salamander in Bosnia who hasn't moved from the same spot since 2010.
+
+# 310
+
+* Traveling salesmen used to carry around miniature versions of everything they were selling.
+* Female grizzly bears can get half-pregnant.
+* When the Vandals sacked Rome in 455AD, they agreed that they would just take the money and not damage any of the property.
+* People who have died from laughing include a fifth century Greek artist who couldn't stop laughing at his own painting, and an Australian dog trainer who died after reading the price difference of some commodities in 1915 as compared to 1920.
+
+# 311
+
+* When the world's largest bottle of wine sprung a leak this year, the owner called the local fire department who stopped the spillage with sandbags.
+* When Michaelangelo sculpted David, the town mayor told him that the nose was too big, so Michaelangelo picked up some dust, climbed to the top of the statue, sprinkled the dust down, and claimed he had fixed it.
+* A plane was once built that had nine wings.
+* This year, a sperm bank lost a court case to a man named Dick Weiner.
