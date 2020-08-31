@@ -2863,3 +2863,21 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * When Michaelangelo sculpted David, the town mayor told him that the nose was too big, so Michaelangelo picked up some dust, climbed to the top of the statue, sprinkled the dust down, and claimed he had fixed it.
 * A plane was once built that had nine wings.
 * This year, a sperm bank lost a court case to a man named Dick Weiner.
+
+# 312
+* Pompeii's new drain system is 2,300 years old.
+* There is a factory in Iran that makes 2000 US, British and Israeli flags every month, specifically for people to burn.
+* The old word for "intestines" was "arse ropes".
+* Researchers have 3D-printed sex dolls for turtles.
+
+# 313
+* Computer pioneer Charles Babbage once cooked himself in an oven for four minutes at 265° just to see what would happen.
+* The manchineel tree is so toxic that if you park under it and it rains the drips from the branches can strip the paint from your car.
+* Cryonic freezing chambers are built to store up to four bodies and five heads.
+* If Hamlet had wanted to buy a lemon, it would have cost him €700.
+
+# 314
+* Before we had the technology to take photos for mugshots, policemen had to visit prisons to memorise all the inmates' appearances.
+* Scientists working in the Arctic Ocean have caught chlamydia and they can't explain how.
+* Jessica Alba has ridden the London Eye thirty-one times.
+* In 2003, the county of Ottowa, Michigan released a brochure for would-be residents, to prepare them for living in the countryside. It included a scratch-and-sniff that emitted the smell of manure.
