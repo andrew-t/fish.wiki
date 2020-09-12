@@ -2819,7 +2819,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 
 * Thomas Edison was once almost killed by flying badger.
 * There are only two groups of animals on earth that live entirely on seaweed, and they are a type of iguana and a type of sheep.
-* In 2017, Chinal launched the world's first lectric cargo ship. The ship is now being used exclusively to carry coal to power stations.
+* In 2017, Chinal launched the world's first electric cargo ship. The ship is now being used exclusively to carry coal to power stations.
 * The first ever instrument made for food quality control was built to test the consistency of jelly.
 
 # 306
@@ -2881,3 +2881,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Scientists working in the Arctic Ocean have caught chlamydia and they can't explain how.
 * Jessica Alba has ridden the London Eye thirty-one times.
 * In 2003, the county of Ottowa, Michigan released a brochure for would-be residents, to prepare them for living in the countryside. It included a scratch-and-sniff that emitted the smell of manure.
+
+# 315
+* Nasa fixed its Mars probe by getting it to whack itself with a shovel.
+* We don't know what the Greek philosopher Plato's real name was. Plato was his wrestling nickname.
+* The first ever internal combustion engine was partially powered by explosive moss.
+* We have arches in our feet for the same reason that we fold slices of pizza.
