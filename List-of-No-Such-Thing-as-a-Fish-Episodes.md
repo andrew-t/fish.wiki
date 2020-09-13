@@ -2887,3 +2887,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * We don't know what the Greek philosopher Plato's real name was. Plato was his wrestling nickname.
 * The first ever internal combustion engine was partially powered by explosive moss.
 * We have arches in our feet for the same reason that we fold slices of pizza.
+
+#316
+* The inventor of condensed milk , Gail Borden, had previously tried inventing a biscuit made of meat.
+* In 2014, four non-related economists with the surname Goodman published a paper about the economics of surname-sharing. The paper was titled "A Few Goodmen".
+* If you wanted to have a bath in Paris in the 1820s, you could have one delivered to your door.
+* Dogs can suffer from a sprained tail if they get too happy.
