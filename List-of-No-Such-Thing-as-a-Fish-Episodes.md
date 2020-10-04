@@ -2888,8 +2888,14 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The first ever internal combustion engine was partially powered by explosive moss.
 * We have arches in our feet for the same reason that we fold slices of pizza.
 
-#316
-* The inventor of condensed milk , Gail Borden, had previously tried inventing a biscuit made of meat.
+# 316
+* The inventor of condensed milk, Gail Borden, had previously tried inventing a biscuit made of meat.
 * In 2014, four non-related economists with the surname Goodman published a paper about the economics of surname-sharing. The paper was titled "A Few Goodmen".
 * If you wanted to have a bath in Paris in the 1820s, you could have one delivered to your door.
-* Dogs can suffer from a sprained tail if they get too happy.
+* Dogs can suffer from a sprained tail if they get too happy. 
+
+# 317
+* When people accidentally swallow coins, their stomachs sometimes punch holes in them.
+* Soldiers in the Russian army weren't issued socks until 2007.
+* In 2016, a man won the lottery for the second time, using the exact same numbers that won it for him the first time. That man's name is Larry Gambles.
+* Zagreb as a museum of hangovers. Its inventor was inspired when a friend woke up one morning with an unexplained bike pedal in his pocket.
