@@ -2899,3 +2899,15 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Soldiers in the Russian army weren't issued socks until 2007.
 * In 2016, a man won the lottery for the second time, using the exact same numbers that won it for him the first time. That man's name is Larry Gambles.
 * Zagreb as a museum of hangovers. Its inventor was inspired when a friend woke up one morning with an unexplained bike pedal in his pocket.
+
+# 318
+* In 1825, Britain's most famous actor was nearly murdered by his own furious audience.
+* It wasn't until 1913 that we finally figured out how to stop our food tasting like our cutlery.
+* Ants have a special stomach which just to contain food to throw up into the mouths of other ants.
+* Ancient Egyptians had artificial egg incubators, but they didn't have thermometers so they measured the temperature of the eggs by holding them to their eyelids.
+
+# 319
+* Loofahs are edible.
+* The man who invented Jumanji did so because he hated Monopoly.
+* There is a man in Brazil who nobody is allowed to go within five miles of.
+* In 19th Century Osaka, flat residents owned the rights to their own urine but the rights to their poo belonged to their landlord.
