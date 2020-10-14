@@ -2911,3 +2911,9 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The man who invented Jumanji did so because he hated Monopoly.
 * There is a man in Brazil who nobody is allowed to go within five miles of.
 * In 19th Century Osaka, flat residents owned the rights to their own urine but the rights to their poo belonged to their landlord.
+
+# 320
+* P. T. Barnum once tried to buy William Shakespeare's birthplace and transport it to America.
+* In 1547, the Venician government assassinated two men to stop them from revealing how mirrors were made.
+* The longest car in the world was so long that it had a literal back-seat driver.
+* Ancient British fruit varieties include the Hen's Turd apple, and the Bloody Bastard pear.
