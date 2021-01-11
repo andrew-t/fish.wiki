@@ -2917,3 +2917,18 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In 1547, the Venician government assassinated two men to stop them from revealing how mirrors were made.
 * The longest car in the world was so long that it had a literal back-seat driver.
 * Ancient British fruit varieties include the Hen's Turd apple, and the Bloody Bastard pear.
+
+# 321
+* If you were to take a corn on the cob and remove each kernel in a row while saying "she loves me" and then "she loves me not", then she will always love you not.
+* Mayan gods include Flyins Scab, Gathered Blood and Pus Demon.
+* In pre-industrial Sweden, some people used slugs as grease to lubricate their cart wheels.
+* In 2019, 69 pilgrims made a journey from the Cerne Abbas Giant to CERN in Geneva, or, as they put it, from the large hardon to the Large Hadron.
+
+# 322
+* Hagfish can eat by sitting inside their dinner and absorbing the nutrients through their skin.
+* 1982's Time Person of the Year was the personal computer. The article announcing it was written on a typewriter.
+* In order to decide which direction to go and preach every day, Fransicans spun round and round until they were so dizzy that they fell over and then went in whichever way their head was pointing.
+* In 2004, a Canadian cheese maker dropped $50,000 of cheese into a lake to make it taste better, but then lost the cheese.
+
+# 353
+* Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
