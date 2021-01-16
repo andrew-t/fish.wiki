@@ -2930,5 +2930,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In order to decide which direction to go and preach every day, Fransicans spun round and round until they were so dizzy that they fell over and then went in whichever way their head was pointing.
 * In 2004, a Canadian cheese maker dropped $50,000 of cheese into a lake to make it taste better, but then lost the cheese.
 
+# 323
+* Early proposals for raising the Titanic back to the ocean's surface included filling it up with ping-pong balls, injecting 180,000 tonnes of vaseline into it, and turning the ship itself into an iceberg.
+* In 1927, an owl was found that had another owl in its stomach, and that owl had a third owl in its stomach.
+* Almost every Englishman at the battle of Agincourt ate a small amount of soil just before the battle started.
+* The first known colouring book was meant for adults.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
