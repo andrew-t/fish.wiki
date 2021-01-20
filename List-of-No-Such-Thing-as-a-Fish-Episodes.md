@@ -2936,5 +2936,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Almost every Englishman at the battle of Agincourt ate a small amount of soil just before the battle started.
 * The first known colouring book was meant for adults.
 
+# 324
+* Sand dunes are brilliant at social distancing.
+* According to a recent publication, people from the North of England are more than twice as likely to be naturally funny than people from the South of England.
+* In 1943, German troops who were rescuing Mussolini had to sieze control of a tourist funicular railway so they could ride a cable car to the top of the hill and pick him up.
+* In medieval Germany, bad musicians were tied to an instrument called the Flute of Shame.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
