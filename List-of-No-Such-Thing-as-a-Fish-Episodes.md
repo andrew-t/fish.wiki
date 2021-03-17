@@ -2942,5 +2942,16 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In 1943, German troops who were rescuing Mussolini had to sieze control of a tourist funicular railway so they could ride a cable car to the top of the hill and pick him up.
 * In medieval Germany, bad musicians were tied to an instrument called the Flute of Shame.
 
+# 325
+* Paris's first public transport system failed, because wealthy travellers bought all the seats for themselves and then persuaded the government to ban poor people.
+* Aladdin is Chinese.
+* Merry-go-rounds were invented in medieval times for knights to ride on.
+* In some parts of Japan, earwigs are known as chinpo-kiri — literally, penis-cutters.
+
+# 326
+* Two days after receiving his latest book, the author of Annals of Gullibility: Why We Get Duped and How To Avoid It, lost hundreds of thousands of dollars in a Ponzi scheme.
+* In 2011, former Paralympian Josh Sundquist, who is missing his left leg, announced that he'd found his soulmate — ie, someone missing a right leg with whom he could split pairs of shoes.
+* You can now diagnose a urinary tract infection using a Fidget Spinner.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
