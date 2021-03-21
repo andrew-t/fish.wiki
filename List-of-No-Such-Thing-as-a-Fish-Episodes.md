@@ -2952,6 +2952,12 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Two days after receiving his latest book, the author of Annals of Gullibility: Why We Get Duped and How To Avoid It, lost hundreds of thousands of dollars in a Ponzi scheme.
 * In 2011, former Paralympian Josh Sundquist, who is missing his left leg, announced that he'd found his soulmate — ie, someone missing a right leg with whom he could split pairs of shoes.
 * You can now diagnose a urinary tract infection using a Fidget Spinner.
+* Al Capone ran a soup kitchen during the Great Depression. He served beed on Thanksgiving in 1930 because there had just been a theft of one thousand turkeys nearby, and he didn't want the authorities to think it was him.
+
+# 327
+* Spies can tell what people are saying by looking at the lights in the room they're in.
+* London Bridge was destroyed by a tornado in 1091.
+* This year's Dutch National Headwind championships was cancelled during the race because it was too windy.
 
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
