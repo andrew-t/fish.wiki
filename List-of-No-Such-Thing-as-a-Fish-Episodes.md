@@ -2957,7 +2957,8 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 327
 * Spies can tell what people are saying by looking at the lights in the room they're in.
 * London Bridge was destroyed by a tornado in 1091.
-* This year's Dutch National Headwind championships was cancelled during the race because it was too windy.
+* This year's Dutch National Headwind Championships was cancelled during the race because it was too windy.
+* Every week, planes drop fifteen million flies on the border between Colombia and Panama.
 
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
