@@ -2898,7 +2898,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * When people accidentally swallow coins, their stomachs sometimes punch holes in them.
 * Soldiers in the Russian army weren't issued socks until 2007.
 * In 2016, a man won the lottery for the second time, using the exact same numbers that won it for him the first time. That man's name is Larry Gambles.
-* Zagreb as a museum of hangovers. Its inventor was inspired when a friend woke up one morning with an unexplained bike pedal in his pocket.
+* Zagreb has a museum of hangovers. Its inventor was inspired when a friend woke up one morning with an unexplained bike pedal in his pocket.
 
 # 318
 * In 1825, Britain's most famous actor was nearly murdered by his own furious audience.
@@ -2959,6 +2959,12 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * London Bridge was destroyed by a tornado in 1091.
 * This year's Dutch National Headwind Championships was cancelled during the race because it was too windy.
 * Every week, planes drop fifteen million flies on the border between Colombia and Panama.
+
+# 328
+* The London Underground used to have a church interval on Sundays.
+* The first ice cream on a stick was called a Good Humour bar. It was a modified version of a lollipop called the Jolly Boy Sucker.
+* Kublai Khan's summer palace could be dismantled and folded away at the end of every summer.
+* According to the people who have drunk it, billion-year-old water tastes terrible.
 
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
