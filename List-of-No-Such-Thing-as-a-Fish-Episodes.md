@@ -2966,5 +2966,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Kublai Khan's summer palace could be dismantled and folded away at the end of every summer.
 * According to the people who have drunk it, billion-year-old water tastes terrible.
 
+# 329
+* Before hermit crabs were called hermit crabs, there was a hermit called Crab.
+* Magna Carta smells of newly pressed sheets, with traces of old socks.
+* Ford has a car wash made of giant ostrich feather dusters.
+* According to Kellogg's, Tony the Tiger is an "adult" cartoon.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
