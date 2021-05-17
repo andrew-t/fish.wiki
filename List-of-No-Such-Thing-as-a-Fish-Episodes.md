@@ -2972,5 +2972,21 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Ford has a car wash made of giant ostrich feather dusters.
 * According to Kellogg's, Tony the Tiger is an "adult" cartoon.
 
+# 330
+* Golden moles shine in all the colours of the rainbow and they'll never know it.
+* Mozart and Beethoven both composed music for an instrument made entirely of glass. It was invented by Benjamin Franklin.
+* Envelopes used to be made of clay.
+* In 1939, America made a huge vehicle to drive across Antarctica. Unfortunately, they put no tread on the tyres, so it couldn't drive on ice.
+
+# 331
+* The Holy Roman Emperor once made every citizen of Milan pluck a fig from a mule's genitals with their teeth.
+* Library books can set on fire if you put them in the microwave.
+
+# 332
+* In the 18th Century, women expressed their political beliefs by wearing decorative stickers on their faces.
+* The very first print run of The Adventures of Huckleberry Finn had to be pulped after a bookstore discovered someone had sneaked a drawing of a penis into one of the illustrations.
+* Before vaccination was invented, the main method of innoculation against smallpox was to powder scabs and blow them up your nose.
+* You can tell if a movie character is a goodie or a baddie by the kind of phone they use.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
