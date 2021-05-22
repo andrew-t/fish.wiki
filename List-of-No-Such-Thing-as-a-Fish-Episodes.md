@@ -2269,7 +2269,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 233
 * On their birthday, every beefeater at the Tower of London gets a gift of a free bottle of Beefeater Gin.
 * The economic activity of the Roman Empire can be measured by studying thousand-year-old ice in Greenland.
-* The umlauts that are used for the band Mötley Crüe are purely decorative. They're not intended to have pronunciation. However, when Mötley Crüe first performed in Germany, the crowd didn't know that, and chanted "/mœtli ˈkʁyːə/!, /mœtli ˈkʁyːə/!"
+* The umlauts that are used for the band Mötley Crüe are purely decorative. They're not intended to have pronunciation. However, when Mötley Crüe first performed in Germany, the crowd didn't know that, and chanted "Mutley Cruh! Mutley Cruh!"
 * Traditionally, indigenous Hawaiians had personalised chants for their genitals.
 
 # 234
@@ -2713,7 +2713,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The Moulin Rouge had a can-can dancer who would distract patrons by kicking off their hats before promptly downing their drinks.
 * In 1959 as a publicity stunt, a three ton block of ice was driven from the Arctic circle to the equator.
 * Prehistoric babies drank from animal-shaped sippy cups. 
-* The reason Movies include that "all persons fictitious" disclaimer at the front is because one of Rasputin's assassins successfully sued MGM for not accurately depicting the events of Rasputin's murder.
+* The reason movies include that "all persons fictitious" disclaimer at the front is because one of Rasputin's assassins successfully sued MGM for not accurately depicting the events of Rasputin's murder.
 
 # 294 
 
@@ -2981,6 +2981,8 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 331
 * The Holy Roman Emperor once made every citizen of Milan pluck a fig from a mule's genitals with their teeth.
 * Library books can set on fire if you put them in the microwave.
+* One of the kings of León was called Anfonso the Slobberer
+* There is a Chinese poem made up of 92 characters in which every word is pronounced "shi". The poem is called "The Lion-Eating Poet In The Stone Den", or, "Shī-shì shí shī shǐ".
 
 # 332
 * In the 18th Century, women expressed their political beliefs by wearing decorative stickers on their faces.
