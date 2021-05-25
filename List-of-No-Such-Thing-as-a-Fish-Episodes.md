@@ -2990,5 +2990,10 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Before vaccination was invented, the main method of innoculation against smallpox was to powder scabs and blow them up your nose.
 * You can tell if a movie character is a goodie or a baddie by the kind of phone they use.
 
+# 333
+* In 1948, a drive-thru, fly-thru cinema opened in New Jersey, where you could watch movies from the seat of your car or the seat of your small aircraft.
+* The Beatles once rejected a £50 million reunion gig because the warm-up act was going to be a man wrestling a great white shark.
+* In 1919, it was ruled that women would be allowed to swim competitively without wearing stockings, on the one condition that they quickly put on a robe as soon as got out of the water.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
