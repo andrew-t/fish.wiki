@@ -2182,7 +2182,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * The first people to live on the moon might be cavemen.
 
 # 219
-* In Singapore, pet fishp have plastic surgeons.
+* In Singapore, pet fish have plastic surgeons.
 * According to scientists, you are more likely to win the Tour de France if you are good looking.
 * In the 19th century, setting type for newspapers was a competitive sport.
 * Britain exports fresh air to China.
@@ -2990,10 +2990,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Before vaccination was invented, the main method of innoculation against smallpox was to powder scabs and blow them up your nose.
 * You can tell if a movie character is a goodie or a baddie by the kind of phone they use.
 
-# 333
+# 334
 * In 1948, a drive-thru, fly-thru cinema opened in New Jersey, where you could watch movies from the seat of your car or the seat of your small aircraft.
 * The Beatles once rejected a £50 million reunion gig because the warm-up act was going to be a man wrestling a great white shark.
 * In 1919, it was ruled that women would be allowed to swim competitively without wearing stockings, on the one condition that they quickly put on a robe as soon as got out of the water.
+* The film of Dr Doolittle was delayed for days after the giraffe being used accidentally stepped on its own penis.
 
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
