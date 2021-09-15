@@ -2996,5 +2996,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In 1919, it was ruled that women would be allowed to swim competitively without wearing stockings, on the one condition that they quickly put on a robe as soon as got out of the water.
 * The film of Dr Doolittle was delayed for days after the giraffe being used accidentally stepped on its own penis.
 
+#335
+* While working as a publisher, poet TS Eliot liked to sit his visiting authors on a whoopie cushion, before offering them an exploding cigar.
+* In 2001, an artist got lost in Los Angeles and decided to make his own sign to stop other people from getting lost in future. Not only did it remain unnoticed for more than a year, but when the city was tipped off, they found that it met all signage rules and they kept it in place for eight years.
+* King Edward III owned a yeti mask.
+* There's a single termite home in Brazil that's the same size as Great Britain.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
