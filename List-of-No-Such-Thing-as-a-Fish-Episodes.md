@@ -2993,7 +2993,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 334
 * In 1948, a drive-thru, fly-thru cinema opened in New Jersey, where you could watch movies from the seat of your car or the seat of your small aircraft.
 * The Beatles once rejected a £50 million reunion gig because the warm-up act was going to be a man wrestling a great white shark.
-* In 1919, it was ruled that women would be allowed to swim competitively without wearing stockings, on the one condition that they quickly put on a robe as soon as got out of the water.
+* In 1919, it was ruled that women would be allowed to swim competitively without wearing stockings, on the one condition that they quickly put on a robe as soon as they got out of the water.
 * The film of Dr Doolittle was delayed for days after the giraffe being used accidentally stepped on its own penis.
 
 # 335
@@ -3007,6 +3007,12 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * To run a Boeing 747, you need a binder full of floppy disks.
 * In the 1920 US election, which was the first after women got the vote in America, only one woman in the whole of Georgia managed to cast a vote.
 * There is a species of Japanese water beetle that survives being swallowed by a frog by crawling through the frog's body and escaping out of its anus.
+
+# 337
+* In 1978, chess player Viktor Korchnoi accused Anatoly Karpov of cheating using an elaborate, yoghurt-based code.
+* [Imitators of Harry Houdini](https://geniimagazine.com/wiki/index.php?title=Houdini_imitators) included Howdiney, Boudini, Oudini, Howdini, Hoedini, Hardini, Houdeen, Bernardi, and Cunning the Jail Breaker.
+* When the gates at Suomenlinna Prison in Finland are locked, it's to keep tourists out, not to keep prisoners in.
+* One of Hawaii's biggest annual festivals is devoted entirely to Spam.
 
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
