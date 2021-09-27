@@ -3002,6 +3002,12 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * After he retired from dancing in his late seventies, Fred Astaire became a skateboarder.
 * The Icelandic word for museum is the same as their word for a flock of sheep.
 
+# 336
+* For fifteen years, German police hunted a serial killer who didn't exist.
+* To run a Boeing 747, you need a binder full of floppy disks.
+* In the 1920 US election, which was the first after women got the vote in America, only one woman in the whole of Georgia managed to cast a vote.
+* There is a species of Japanese water beetle that survives being swallowed by a frog by crawling through the frog's body and escaping out of its anus.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
 
