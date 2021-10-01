@@ -3014,6 +3014,12 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * When the gates at Suomenlinna Prison in Finland are locked, it's to keep tourists out, not to keep prisoners in.
 * One of Hawaii's biggest annual festivals is devoted entirely to Spam.
 
+# 338
+* One theory of the origin of the nursery rhyme "Pussycat Pussycat" is that it's a reference to Queen Anne's poor personal hygeine and an accumulation of grime that once fell out of her skirt during a service at St Paul's Cathederal.
+* In 1862, there was a special cravat invented to stop people strangling you in the street.
+* For 24 years, any ship travelling between Wellington and Nelson in New Zealand would be guided through the most dangerous section by a dolphin called Pelorus Jack
+* The Arthur Conan-Doyle estate is currently suing Netflix for showing Sherlock Holmes as having feelings and respecting women.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
 
