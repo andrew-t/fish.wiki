@@ -3020,6 +3020,18 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * For 24 years, any ship travelling between Wellington and Nelson in New Zealand would be guided through the most dangerous section by a dolphin called Pelorus Jack
 * The Arthur Conan-Doyle estate is currently suing Netflix for showing Sherlock Holmes as having feelings and respecting women.
 
+# 339
+* I wanted to make a YouTube video about how interesting strobe lighting is, but the likelihood was it would give one of my viewers an epileptic fit so I've come on a podcast to talk about it instead.
+* From the 1880s until 1927, Paris had an underground clock system which ran on puffs of air.
+* After a penguin had to be isolated due to health issues, zookeepers in Perth are keeping him entertained by letting him binge watch Pingu.
+* The person who measured the world's tallest tree did so by climbing to the top of it and dropping a tape measure down.
+
+# 340
+* Along with their drink, New Yorkers in bars used to be served a sandwich full of rubber.
+* Dead fish can swim upstream.
+* When the Berlin wall fell, one of the results was an 18,000,000 car traffic jam.
+* There is a stone marker in Wisconsin that commemorates the spot where Elvis Presley once successfully stopped a fight by jumping out of his limo, pulling some karate moves, and threatening to kick everyone's ass.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
 
