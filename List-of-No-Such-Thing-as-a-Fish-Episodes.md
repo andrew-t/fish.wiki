@@ -3032,6 +3032,11 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * When the Berlin wall fell, one of the results was an 18,000,000 car traffic jam.
 * There is a stone marker in Wisconsin that commemorates the spot where Elvis Presley once successfully stopped a fight by jumping out of his limo, pulling some karate moves, and threatening to kick everyone's ass.
 
+# 341
+* In 1943, a spy who topped the Gestapo's Most Wanted list was New Zealander Nancy Wake, who once judo-chopped a Nazi to death.
+* John Cleese's silly walk is exactly 6.7 times sillier than a normal walk.
+* In 1814, there were days of rioting in Dublin because a dog who was supposed to be starring in a play failed to show up on stage.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
 
