@@ -3036,6 +3036,13 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In 1943, a spy who topped the Gestapo's Most Wanted list was New Zealander Nancy Wake, who once judo-chopped a Nazi to death.
 * John Cleese's silly walk is exactly 6.7 times sillier than a normal walk.
 * In 1814, there were days of rioting in Dublin because a dog who was supposed to be starring in a play failed to show up on stage.
+* While filming Return of the Jedi in the forests of California, the actor who played Chewbacca had to be accompanied by crewmembers in brightly coloured vests so that he wasn't shot by Bigfoot hunters.
+
+# 342
+* Theodore Roosevelt once was shot in the chest but survived thanks to a fifty-page-long speech tucked into his coat pocket. He delivered the speech reading from pages that now had two massive bullet holes in them.
+* Some squirrels can put themselves in a deep freeze for the winter, and thaw themselves out to have a pee, and then freeze themselves again.
+* In 1385, a four-year court case began after two knights embarrassingly turned up to a battle wearing the same coat of arms.
+* The Audubon Bird Protection Society has warned its members against birdsplaining.
 
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
