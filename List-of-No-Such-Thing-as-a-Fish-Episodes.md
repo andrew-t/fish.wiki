@@ -2625,7 +2625,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * There was a Disneyland in England 569 years before there was one in America.
 * Every year in Japan, there is an annual anti-Valentine march held by a group known as the Revolutionary Alliance of Unpopular Men.
 * During World War II, the guns of the ship The HMS Queen Elizabeth were cleaned by wrapping a priest in a large cloth and pulling him through the barrels like a human pipe cleaner.
-• Between 1910 and 1912, the Washington Post frequently tried to interview the president's pet cow.
+* Between 1910 and 1912, the Washington Post frequently tried to interview the president's pet cow.
 
 # 282
 
