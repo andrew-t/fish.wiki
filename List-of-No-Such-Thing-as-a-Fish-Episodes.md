@@ -2359,7 +2359,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 # 246
 
 * There is a special language in Papua New Guinea that is only used when gathering nuts
-* The man who worked out who to stop soft cheese going mouldy came from a place called Molde
+* The man who worked out how to stop soft cheese going mouldy came from a place called Molde
 * When Charles Darwin submitted On The Origin Of Species to his publisher, the publisher suggested he should rewrite it exclusively about pigeons.
 * King Louis XIII of France had a royal anagrammist.
 
