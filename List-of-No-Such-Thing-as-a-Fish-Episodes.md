@@ -782,7 +782,7 @@ Presenters: Alex Bell, Karl Kruszelnicki, Murray, and Schreiber
 * Two people in Sydney every week get bitten by ticks and shortly afterwards become allergic to meat for the rest of their lives. (Kruszelnicki)
 * The Millennium bug is going to hit in 2038. (Murray)
 * Buckminster Fuller's complete diaries take over 18 metres of shelf space. (Bell)
-* Australian scientists have recently named a new discovered species of fish: "blue bastard". (Schreiber)
+* Australian scientists have recently named a newly discovered species of fish: "blue bastard". (Schreiber)
 
 # 85. [No Such Thing As Michaelangelo's Snowman][citenote108] (2015-10-30)
 
