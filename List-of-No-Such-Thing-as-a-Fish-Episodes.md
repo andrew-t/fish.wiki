@@ -3044,6 +3044,12 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In 1385, a four-year court case began after two knights embarrassingly turned up to a battle wearing the same coat of arms.
 * The Audubon Bird Protection Society has warned its members against birdsplaining.
 
+# 343
+* During out-of-hours periods, hospitals' CT scanners are sometimes used to scan Egyptian mummies
+* In 1973, British Rail successfully designed and patented a flying saucer.
+* In 2017, the US Defence Secretary had a light installed in his bathroom which would turn on if North Korea launched a nuclear missile.
+* Fashion historian Hilary Davidson has invented the Bill and Ted Test, which judges the historical accuracy of movie costumes by comparing them against the surprisingly accurate movie Bill and Ted's Excellent Adventure.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
 
