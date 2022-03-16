@@ -257,7 +257,7 @@ Presenters: Harkin, Murray, Ptaszynski and Schreiber
 * In 19th century America you could be committed to a mental asylum for reading a novel. (Ptaszynski)
 * The Greenland shark is so slow it needs all of its food to be asleep in order to eat it. It can only swim at 1mph, so if the prey moves it will outrun the shark. (Schreiber)
 * The head of the International Chess Federation, Kirsan Ilyumzhinov, believes chess was brought to Earth by aliens. (Harkin)
-* The yakuza has its own website that has a theme tune designed to attract new members. (Murray)
+* The Yakuza has its own website that has a theme tune designed to attract new members. (Murray)
 
 # 30. [No Such Thing As A Song in the Sound of Music][citenote33] (2014-10-10)
 
@@ -3049,6 +3049,18 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * In 1973, British Rail successfully designed and patented a flying saucer.
 * In 2017, the US Defence Secretary had a light installed in his bathroom which would turn on if North Korea launched a nuclear missile.
 * Fashion historian Hilary Davidson has invented the Bill and Ted Test, which judges the historical accuracy of movie costumes by comparing them against the surprisingly accurate movie Bill and Ted's Excellent Adventure.
+
+# 344
+* In India, you automatically get a government job if you qualify for the Olympics, and if you win a medal, you get a promotion.
+* The photo of the Wright Brothers' first flight was taken by a man who had never used a camera before.
+* On the French island of Ile de Ré, the donkeys wear trousers.
+* In the late 1960s, the CIA considered assassinating people using lightning.
+
+# 345
+* In the 1930s, the ghost of a swearing mongoose led the BBC to revise its working conditions.
+* Famous occultist Aleister Crowley used to make a curry so hot that he only served it on glaciers, so that diners could use the snow to cool their mouth down afterwards.
+* Japan's Yakuza have been told they are no longer allowed to join in trick or treating.
+* Ghost crabs use teeth in their stomachs to growl at their enemies.
 
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
