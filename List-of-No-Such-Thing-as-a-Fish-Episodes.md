@@ -3062,6 +3062,12 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Japan's Yakuza have been told they are no longer allowed to join in trick or treating.
 * Ghost crabs use teeth in their stomachs to growl at their enemies.
 
+# 346
+* When you do a spacewalk, you have to wear sixteen layers of clothing and a nappy.
+* Visitors to the Sarawak cave in Borneo don't report feeling claustrophobic, they report feeling agoraphobic.
+* Chicago has an alcoholic spirit which tastes so bad that its own founder used to boast that only one in 49 men liked it.
+* Land Rover once released a manual which was edible, so if you got lost in the desert you could eat it to survive.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
 
