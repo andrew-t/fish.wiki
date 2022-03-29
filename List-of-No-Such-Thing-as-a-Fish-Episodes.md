@@ -3009,10 +3009,10 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * There is a species of Japanese water beetle that survives being swallowed by a frog by crawling through the frog's body and escaping out of its anus.
 
 # 337
-* In 1978, chess player Viktor Korchnoi accused Anatoly Karpov of cheating using an elaborate, yoghurt-based code.
-* [Imitators of Harry Houdini](https://geniimagazine.com/wiki/index.php?title=Houdini_imitators) included Howdiney, Boudini, Oudini, Howdini, Hoedini, Hardini, Houdeen, Bernardi, and Cunning the Jail Breaker.
-* When the gates at Suomenlinna Prison in Finland are locked, it's to keep tourists out, not to keep prisoners in.
-* One of Hawaii's biggest annual festivals is devoted entirely to Spam.
+* By complete coincidence the center of North America is called Center.
+* The modern door handle was invented by Ludwig Wittgenstein.
+* In 1801, England had a celebrity ox which had its own coach and horses.
+* The world's least frequently published newspaper is released once every four years on leap day. The print edition costs €4.70, or you can subscribe to it for €100 per century.
 
 # 338
 * One theory of the origin of the nursery rhyme "Pussycat Pussycat" is that it's a reference to Queen Anne's poor personal hygeine and an accumulation of grime that once fell out of her skirt during a service at St Paul's Cathederal.
@@ -3068,11 +3068,89 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Chicago has an alcoholic spirit which tastes so bad that its own founder used to boast that only one in 49 men liked it.
 * Land Rover once released a manual which was edible, so if you got lost in the desert you could eat it to survive.
 
+# 347
+* In 1978, chess player Viktor Korchnoi accused Anatoly Karpov of cheating using an elaborate, yoghurt-based code.
+* [Imitators of Harry Houdini](https://geniimagazine.com/wiki/index.php?title=Houdini_imitators) included Howdiney, Boudini, Oudini, Howdini, Hoedini, Hardini, Houdeen, Bernardi, and Cunning the Jail Breaker.
+* When the gates at Suomenlinna Prison in Finland are locked, it's to keep tourists out, not to keep prisoners in.
+* One of Hawaii's biggest annual festivals is devoted entirely to Spam.
+
+# 348
+* Sir Roger Penrose, the mathematician who's just won the Nobel Prize, once designed a theoretically infinite geometrical pattern called the Penrose tiles. He then sued a toilet paper company for stealing it and creating a theoretically infinite toilet paper roll.
+* Washington State's Department of Agriculture recently lost track of the single hornet they were trying to follow.
+* 2 years after the release of the first James Bond movie, an actual British spy called James Bond was discovered in Poland.
+* In 1970, burglars managed to successfully get past an unpickable door lock and steal American government documents by tapping a note to it a few hours beforehand that read "Please don't lock this door tonight".
+
+# 349
+* Museums need visitors' breath in order to preserve their exhibits properly.
+* In 1997, a mass tug of war went so badly wrong that it ripped two of the contestants' arms off.
+* In medieval elections, you were supposed to object to any suggestion that you wanted to win. When he became Archbishop of Canterbury in 1093, Saint Anselm refused to accept the ceremonial staff, so they had to break his fingers to force it into his hand.
+* The reason America has a national anthem is down to Robert Ripley, believe it or not.
+
+# 350
+* From the Lismore Library in Australia you can borrow a person.
+* It's illegal in the UK to tickle a trout.
+* All of the cheese eaten on Antarctica is past its expiration date.
+* In 1990, a British Airways flight landed with one pilot in the cockpit and the other hanging by his legs outside the front window.
+
+# 351
+* 1 in 3 people in the UK has seen the Queen in real life.
+* In 1714, when a Dutch ship ran out of ammunition 14 hours into a battle, the captain sent a boat over to the enemy asking to borrow some gunpowder and cannonballs so they could continue the fight.
+* Vanilla farmers in Madagascar stamp their names on each individual pod on the vine.
+* Russian football team FC Sakhalin are based in such a remote town that, to get to their closest away game, they have to travel one sixth of the circumference of the Earth.
+
+# 352
+* There is such a big market for fake letters by Abraham Lincoln that people have started selling fake fakes.
+* If you ask someone what day it is, they'll take twice as long to answer on a Wednesday as they would on a Monday or Friday.
+* According to Vietnamese historians, Chinese forces were once defeated by a woman who had breasts so long she had to throw them over her shoulders in battle.
+* One of the few incredibly rare times a giant squid has been seen attacking an ocean vessel, which was an image made famous by Jules Verne, was in 2003, when a boat was attacked while competing in the Jules Verne Trophy race.
+
 # 353
 * Every year in the UK, a joke committee gets together to whittle down a shortlist of jokes that they think are unfunny enough to put in Christmas crackers.
+* In the 1880s, to defend against attacks on nativity scenes, one priest issued knuckledusters to his congregation.
+*  When asked this year, 21% of people said they didn't want Christmas carol singers visiting their home because of coronavirus. Another 55% said they didn't want carol singers regardless of coronavirus.
+* Jim Carrey's makeup for the Grinch was so onerous to apply, the studio brought in one of the CIA's experts at enduring torture to help him get through it.
+
+# 354
+* If the 31st of December is on a Wednesday, technically that week is "Week 1" of the new year. (Ptaszynski)
+* André Vingt-Trois is the thirtieth Archbishop of Paris - his surname means 23. (Schreiber)
+* Indian luger Shiva Keshavan had to make a sled with wheels on and train on busy roads in the Himalayas, (Murray)
+* The earliest version we have of Old MacDonald Had a Farm is Old Missouri Had a Mule. (Harkin)
+* When planes are about to land, a computer in the cockpit yells at pilots to decide whether it's safe to proceed. (Schreiber)
+* A rural farmhouse belonging to Joyce Taylor has 600 million IP addresses. (Ptaszynski)
+* Jules Verne scholars refer to the novel as "Around the World in Eighty Days" and the play as "Around the World in 80 Days". (Ptaszynski)
+* The CIA collected jokes from the Soviet Union. (Harkin)
+* The first person to receive a gold medal in snowboarding had his medal stripped and then returned a few days later. (Ptaszynski)
+* During the 1984 Olympics McDonalds ran a promotion meaning you would get free food when the US team won a medal. They did not count on the * Soviet Union boycotting the event. (Toksvig)
+* Nervana headphones send electrical impulses into your brain in time to the beat of the music you're listening to, making you even happier than you would've been. (Ptaszynski)
+* After German reunification, the one thing East Germans insisted on keeping the same was the men on the traffic lights. (Murray)
+* The American Dairy Association has a page of Famous Cows of the World, which includes Elm Farm Ollie, the first cow to fly in an aeroplane. (Ptaszynski)
+* The reviews for the restaurant Wong Kei went down after they started being polite to customers. (Schreiber)
+* Members of the Devenish-Phibbs family are named on plaques park benches all over the UK, even though they don't exist. (Ptaszynski)
+* Scientists are trying to find out who killed the Dodo with a CT scanner. (Murray)
+* Beer was banned in Iceland until 1989. (Murray)
+* When the Queen stops eating, everyone else at the table has to stop eating as well. Queen Victoria was so greedy that she would eat incredibly quickly, and by the time the last guests were being served, she would have finished the course. (Ptaszynski)
+* In 2015 the Finnish police asked citizens to inform them if they saw a pizza for sale for under €6. (Harkin)
+* For just $1,250 you can buy a single hair from the horse that Lincoln rode in the 1860 election, Old Bob, who also attended Lincoln's funeral. (Murray)
+* Until about 1998 there was a man working for the California Fish and Wildlife service called Terry Grosz, who would catch salmon poachers by pretending to be a salmon caught on their hook. (Schreiber)
+* The Bryan brothers have a second job as a band. One of their songs has cameos from Andy Murray and Novak Djokovitch. (Ptaszynski)
+* Ghost crabs are very house-proud, but only when they are sexually mature. (Ptaszynski)
+* A CT scan of Egyptian priest Nesyamun revealed what his voice sounded like: Britney Spears. (Harkin)
+* There are fewer chess players online than we think there are, because players create fake accounts, play themselves, and defeat them to raise their own ranking. (Schreiber)
+* The Tyburn Angling Society still meet up once a year to report how many fish they've caught in the Tyburn river. As the river has been fully enclosed and absorbed into London's sewer system, the number is always zero. (Schreiber)
+* When Harry Houdini fought with his wife he would leave the house, walk around the block, and then come back and throw his hat in through the door. If she threw the hat back, she was still angry. (Murray)
+* The oldest story about Mongooses is from 3000 years ago. (Harkin)
+* The only monarch Finland ever had was a German who never visited Finland. (Ptaszynski)
+* The art forger Elmyr de Hory did so many forgeries of the artist Amedeo Modigliani that today we can't tell which works are real and which are forgeries. (Harkin)
+* During the Second World War, a pair of Dutch sisters would cycle around and ambush Nazi collaborators. (Ptaszynski)
 
 # 355
 * While working as a publisher, poet TS Eliot liked to sit his visiting authors on a whoopie cushion, before offering them an exploding cigar.
 * In 2001, an artist got lost in Los Angeles and decided to make his own sign to stop other people from getting lost in future. Not only did it remain unnoticed for more than a year, but when the city was tipped off, they found that it met all signage rules and they kept it in place for eight years.
 * King Edward III owned a yeti mask.
 * There's a single termite home in Brazil that's the same size as Great Britain.
+
+# 356
+* Whenever JFK flew in Air Force One, he was sat in a rocking chair.
+* Due to Covid-19, the 2020 Twenty20 cricket world cup will be in 2021, and the 2021 Twenty20 will happen in 2022.
+* In 1682, Russia was ruled by two half-brothers aged 16 and 10. A special double throne was built so they could make proclamations together, but it had a secret window behind it so they could get messages from their sister Sophia, who was literally the power behind the throne.
+* If an octopus's arm comes off, it will keep picking up food and trying to put it where its mouth used to be.
