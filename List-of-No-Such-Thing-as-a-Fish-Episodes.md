@@ -3120,7 +3120,7 @@ Presenters: Jason Hazeley, Murray, Ptaszynski and Schreiber
 * Jules Verne scholars refer to the novel as "Around the World in Eighty Days" and the play as "Around the World in 80 Days". (Ptaszynski)
 * The CIA collected jokes from the Soviet Union. (Harkin)
 * The first person to receive a gold medal in snowboarding had his medal stripped and then returned a few days later. (Ptaszynski)
-* During the 1984 Olympics McDonalds ran a promotion meaning you would get free food when the US team won a medal. They did not count on the * Soviet Union boycotting the event. (Toksvig)
+* During the 1984 Olympics McDonalds ran a promotion meaning you would get free food when the US team won a medal. They did not count on the Soviet Union boycotting the event. (Toksvig)
 * Nervana headphones send electrical impulses into your brain in time to the beat of the music you're listening to, making you even happier than you would've been. (Ptaszynski)
 * After German reunification, the one thing East Germans insisted on keeping the same was the men on the traffic lights. (Murray)
 * The American Dairy Association has a page of Famous Cows of the World, which includes Elm Farm Ollie, the first cow to fly in an aeroplane. (Ptaszynski)
